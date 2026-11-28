@@ -1,5 +1,13 @@
 # Push Preview: iskill-archive Content
 
+## MiniMax-H3 Audio Preparation Comparison Update
+
+Adds the public CC0 creek GIF for
+[vllm-project/vllm-omni#11005](https://github.com/vllm-project/vllm-omni/pull/11005)
+with baseline `085d7dba` on the left and candidate `317201fa` on the right.
+The media index records the transcode and checksums and identifies the candidate
+shown in each archived animation.
+
 This update adds the public archive, the selected formal evidence records and one
 evidence lesson for a cross-clip video-VAE tile-balance scheduler in
 `vllm-project/vllm-omni`.
