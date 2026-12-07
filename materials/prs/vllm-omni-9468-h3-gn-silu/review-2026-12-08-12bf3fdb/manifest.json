@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "sha256": "31e03734406f55e17fc16d5a30e3f042056481dd9b9c7cf051c02b1b44a7dfe7",
-    "bytes": 3353
+    "sha256": "c9d13763a08930b247a3296051d78a73e11b676ee1c999250e02fef23c36e9ad",
+    "bytes": 3711
   },
   "baseline.mp4": {
     "sha256": "af019d6036ce39cb87795492ee3bff7fd471c9a45ce4da62c3efaeb96079c9d3",
@@ -16,8 +16,8 @@
     "bytes": 1596625
   },
   "component.json": {
-    "sha256": "9664c098876ea9864d9fcaddf490dc1e15123f9017914291699bc0eb1234e87c",
-    "bytes": 8776
+    "sha256": "dadfc947a28346419e64557abefa2c547969f058b0f908a360c686930c14947f",
+    "bytes": 9298
   },
   "cpu-tests.json": {
     "sha256": "a72fe1608a5cf9446eedb2fe70b80a9464927a19c382543c6cd233f299307b55",
@@ -26,5 +26,17 @@
   "ref2va.json": {
     "sha256": "4707d1d92bacfd2d8dedb03b3b722e7f4fa199276a80167573cde24485bb84af",
     "bytes": 4764
+  },
+  "round2-actual-video-vae.sha256": {
+    "sha256": "47866b1b0b2ba1c65d02a725bb9c64f8bb06808c7e35ee1812feaacc971cf432",
+    "bytes": 1461
+  },
+  "round2-repro-component.md": {
+    "sha256": "909718c7b5c13960c7d7fe94d2ef86cac0b55b145ec76c14dc6d3fe2eb31af9b",
+    "bytes": 5647
+  },
+  "round2-repro-component.py": {
+    "sha256": "b3aa51053c8aaef2c5c2b1302ddc8a3c11ffe4e4b13b9e7078f88343d5d844ba",
+    "bytes": 3700
   }
 }

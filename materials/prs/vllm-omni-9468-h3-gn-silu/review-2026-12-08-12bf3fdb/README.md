@@ -41,3 +41,7 @@ curl --fail-with-body -sS http://127.0.0.1:18781/v1/videos/sync \
   -F "extra_params=$(jq -c '{task, duration:.request.duration, audio_flow_shift:.request.audio_flow_shift}' ref2va.json)" \
   "${references[@]}" -o output.mp4
 ```
+
+## Component reproducibility
+
+[Component runner, exact image and ABBA invocation](round2-repro-component.md) · [Mounted video VAE file digests](round2-actual-video-vae.sha256). The digests cover all 18 files, including the weight file. They were collected from the same read-only mount after the runs. The latest file modification time preceded both arms.

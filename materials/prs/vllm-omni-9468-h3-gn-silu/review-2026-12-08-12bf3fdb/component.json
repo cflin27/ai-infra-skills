@@ -304,5 +304,14 @@
       ],
       "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
     }
-  ]
+  ],
+  "component_replay": {
+    "procedure": "round2-repro-component.md",
+    "runner": "round2-repro-component.py",
+    "checkpoint_file_sha256": "round2-actual-video-vae.sha256",
+    "checkpoint_subtree": "Ref2VA/video_vae",
+    "checkpoint_upstream_download_revision_verified": false,
+    "container_registry_digest": "quay.io/ascend/vllm-omni@sha256:90697565a70b2d528e1cc869f7a5448f83f3e243254b961cb2a9c1de2772eb8a",
+    "container_image_id": "sha256:137f646fb163da421d90b206d7927faf27a9abe16ffb7791605e7efac7816f1a"
+  }
 }
