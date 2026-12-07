@@ -1,5 +1,14 @@
 # Push Preview: iskill-archive Content
 
+## Cache-DiT Contribution Workflow
+
+Updates existing skills with public interface checks, post-merge retrospectives,
+authorized accelerator sharing probes, remote-first profile summaries, and
+review-ready evidence bundles. Adds a lesson on public entry point parity from
+[Cache-DiT #1474](https://github.com/vipshop/cache-dit/pull/1474)
+and [#1475](https://github.com/vipshop/cache-dit/pull/1475).
+
+
 ## MiniMax-H3 Audio Preparation Comparison Update
 
 Adds the public CC0 creek GIF for

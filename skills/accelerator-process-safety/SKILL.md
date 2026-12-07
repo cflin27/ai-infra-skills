@@ -46,6 +46,23 @@ Before starting a workload:
 Do not launch a baseline and candidate on the same physical device group at the
 same time unless the experiment explicitly requires and records that layout.
 
+## Approved Device Sharing
+
+Low utilization and available device memory describe capacity. Check that the
+installed runtime permits the intended context and container concurrency.
+
+- Use exclusive devices for latency claims. When the owner permits a
+  low-load device for functional, correctness or process-local memory
+  checks, observe occupancy over a short window and prove concurrent
+  execution with a synchronized native operation before loading a model.
+- Treat a busy initialization result as a failed preflight for that host,
+  device, occupancy and configuration. Retry when that state changes.
+- If a sharing setting change is authorized, use an idle device in its
+  effective scope. Record the initial value, demonstrate overlapping work
+  from two isolated test processes, restore the prior value, and verify
+  both the setting and resource release. If the setting affects other devices
+  or workloads, account for them before changing it.
+
 ## Ownership Evidence
 
 Use multiple signals before stopping or reusing a process:

@@ -119,6 +119,7 @@ datasets.
   instrumentation, a second stage that exits by signal on a clean shutdown,
   measurement hooks as part of the guard, peak scope as part of the claim, and
   warmup-versus-formal output checks.
+- [public-entry-point-parity.md](public-entry-point-parity.md): default routing, actual execution across entry points, repository learning surfaces, and post-merge review.
 - [templates/lesson.md](templates/lesson.md): lesson entry template.
 
 ## Promotion Rule

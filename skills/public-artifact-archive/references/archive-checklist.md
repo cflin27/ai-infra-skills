@@ -24,3 +24,15 @@
 - Warmup, formal timing, profile, and correctness modes are separated.
 - Missing evidence is marked as not run or unavailable.
 - Links and relative paths resolve.
+
+## Preparing the Evidence Commit
+
+- Reuse a verified evidence checkout or sparse worktree. Check the remote owner,
+  repository and destination ref before writing, especially when a fork and
+  upstream use the same branch name.
+- Start with the smallest reviewable evidence bundle: exact commands, results
+  table, machine-readable metrics, and representative paired outputs.
+- Stage the reviewed files together. Link to paths at an immutable public
+  commit, and verify the final links from the PR description. Keep bulk trace
+  transfers separate from the small bundle when the review can proceed with
+  summarized evidence.

@@ -1,6 +1,6 @@
 ---
 name: open-pr-maintenance
-description: Maintain open-source pull requests through review, revision, validation, and maintainer replies. Use when auditing PR feedback, checking CI, updating a branch after comments, writing a concise response, or archiving PR validation and benefit material for public consumption.
+description: Maintain open-source pull requests through review, revision, validation, and maintainer replies. Use when auditing PR feedback, checking CI, updating a branch after comments, writing a concise response, or running a post-merge retrospective and archiving public evidence.
 ---
 
 # Open PR Maintenance
@@ -9,7 +9,7 @@ description: Maintain open-source pull requests through review, revision, valida
 
 Use this skill to keep public PR work tidy and auditable. It covers the loop
 from review intake through code changes, validation, public evidence updates,
-and maintainer replies.
+maintainer replies, and post-merge retrospectives.
 
 ## Source
 
@@ -30,8 +30,10 @@ in `materials/prs/<topic>/README.md`.
 6. Update the PR description or evidence material when behavior, validation, or
    tradeoffs changed.
 7. Reply briefly: what changed, what was validated, and any remaining limit.
-8. Archive only public-safe RFC, validation, and benefit material under
-   `materials/prs/`.
+8. Once a PR is merged, reconcile the tested revision and merge revision.
+   Review missed contracts and normal workflow bottlenecks, then record a
+   concrete change for the next PR. Follow the post-merge steps in
+   [review-loop.md](references/review-loop.md).
 
 ## Communication Rules
 

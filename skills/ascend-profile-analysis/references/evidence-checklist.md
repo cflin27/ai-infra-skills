@@ -35,3 +35,20 @@ Use this checklist before trusting a profile comparison.
 - Baseline and candidate were not run through different service pipelines.
 - Exactness, numeric tolerance, or media equivalence was checked when behavior
   might change.
+
+## Transfer and Triage
+
+- Keep the raw dump under the run ID. On the profiling host, first export
+  compact operator counts, kernel durations and time windows, plus a manifest
+  with units and the commands that produced them.
+- Start analysis with the compact exports. Fetch a focused raw trace when an
+  open question needs event ordering, dependencies or call stacks. Record
+  checksums when raw evidence moves.
+- Pair the formal profiler-disabled timing with the selected instrumented run
+  by configuration. Compare both kernel busy-time union and uncovered time
+  inside the first-to-last kernel span. An uncovered interval alone cannot
+  identify which host activity caused it.
+- If a kernel speeds up while end-to-end latency rises, test one controlled
+  ablation at a time. For dynamic quantization, changing eligible layers can
+  test activation quantization calls and shape effects while measurements of
+  latency, memory and output fidelity expose the trade-offs.
