@@ -43,6 +43,28 @@ Use this shape:
 3. State validation.
 4. Mention remaining limitations only if they matter to merge safety.
 
+## Workflow improvement checkpoint
+
+Run this before the final handoff for an execution round, including one that
+ends waiting for review, devices, or upstream merge.
+
+- Identify any observed repeatable miss or bottleneck from the review, test,
+  experiment, or execution record. State the earlier signal, the concrete
+  check or change, and how the next task can verify it.
+- Apply the smallest justified fix to an existing instruction, checklist, or
+  script. Keep repository contracts and evidence with the project or local
+  work item. Change the shared skill or lesson when the rule is reusable
+  across repositories and supported by public evidence or a portable example.
+  Record a pending hypothesis with its next check in the work item.
+- Identify the actual installed skill checkout before editing it. Validate
+  docs and links, or exercise changed scripts against the failure they address.
+  Preserve unrelated edits and stage only this task's diff. Where publication
+  is authorized, check the destination and staged content, push, then read
+  back the remote revision. Otherwise record the local update and its location.
+- When a checkpoint produces no supported change, leave the skill untouched.
+  If awaiting merge, retain the handoff and use the existing tracking
+  mechanism when configured. A later merge check should reuse the same work item.
+
 ## Post-merge retrospective
 
 - Confirm the merge commit, final PR head, and exact validation revision. Keep
@@ -57,8 +79,11 @@ Use this shape:
 - Update the owning repository for project behavior, the user's local tools
   for environment preferences, and existing shared skills for reusable
   methods. Reconcile run ownership and any task-specific polling before closing.
-- For public archival, retain only public-safe material and use the approved
-  publication workflow.
+- Record the platform merger if applicable. Use upstream repository, PR
+  number, and merge SHA to avoid repeating a completed retrospective.
+  Resume any pending publication from the existing record. Apply new lessons
+  through the [workflow improvement checkpoint](#workflow-improvement-checkpoint).
+  Retain only public-safe material in public archives.
 
 A distilled public record can include:
 

@@ -1,6 +1,6 @@
 ---
 name: open-pr-maintenance
-description: Maintain open-source pull requests through review, revision, validation, and maintainer replies. Use when auditing PR feedback, checking CI, updating a branch after comments, writing a concise response, or running a post-merge retrospective and archiving public evidence.
+description: Iterate an open-source pull request from its URL through review, revision, validation, and authorized updates. Use to address feedback, prepare a PR for merge, or complete post-merge review and improve the workflow from observed results.
 ---
 
 # Open PR Maintenance
@@ -20,20 +20,26 @@ in `materials/prs/<topic>/README.md`.
 
 ## Workflow
 
-1. Read the latest PR state: description, diff, CI, review comments, and
-   maintainer replies.
+1. Resolve the supplied PR URL to its upstream repository and PR number.
+   Read the current head, base, diff, CI, and maintainer feedback. Use the
+   target repository's contribution rules. If a local workbench skill is
+   available, use it to find the matching work item and resume its acceptance
+   gates and prior evidence.
 2. Classify comments as correctness, API behavior, tests, docs, style, or
    question-only.
 3. Audit the current branch against the latest public base before changing it.
 4. Make the smallest public-safe change that answers the review.
 5. Run relevant tests or explain why they were not run.
-6. Update the PR description or evidence material when behavior, validation, or
-   tradeoffs changed.
-7. Reply briefly: what changed, what was validated, and any remaining limit.
-8. Once a PR is merged, reconcile the tested revision and merge revision.
-   Review missed contracts and normal workflow bottlenecks, then record a
-   concrete change for the next PR. Follow the post-merge steps in
-   [review-loop.md](references/review-loop.md).
+6. Complete any required independent review on the current head. Update the
+   evidence and prepare a concise reply or PR description as needed. Publish
+   those updates when authorized. Treat readiness for merge as the default
+   endpoint. Merge only with explicit authorization.
+7. Before handing back an execution round, run the
+   [workflow improvement checkpoint](references/review-loop.md#workflow-improvement-checkpoint).
+   Apply supported improvements to the relevant workflow in the same task.
+   When a tracked PR is observed merged, complete the
+   [post-merge retrospective](references/review-loop.md#post-merge-retrospective),
+   including when a subsequent session or scheduled check first detects it.
 
 ## Communication Rules
 

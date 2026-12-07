@@ -1,5 +1,11 @@
 # Push Preview: AI Infra Skills
 
+## PR workflow improvement checkpoint
+
+Adds PR URL intake and a round-end checkpoint that applies evidence-backed
+improvements to the appropriate workflow. A confirmed merge triggers the full
+retrospective and deduplicates it by merge SHA.
+
 ## Cross-project local use
 
 Documents user-level skill discovery, one checkout for multiple projects, and
