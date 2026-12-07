@@ -12,7 +12,7 @@ The tested component revisions are recorded in `component.json`. If the componen
 
 [Side-by-side comparison with audio](comparison.mp4) shows baseline on the left and candidate on the right. It uses the candidate audio track; the two original files retain the measured streams. [CPU test totals](cpu-tests.json).
 
-The video component probe counted 5,600 fused calls. The HTTP smoke produced equal outputs. Its observer did not capture a request-scoped fusion count.
+The video component probe counted 5,600 fused calls. The HTTP smoke produced equal outputs. Its original observer did not capture a request-scoped count. The [supplemental HTTP observation](request-fusion-observation.json) counted 4,900 successful fused calls on the outgoing candidate and returned the same original MP4 bytes.
 
 ## Replay the HTTP check
 

@@ -1,0 +1,53 @@
+{
+  "candidate": "12bf3fdbe56dc5c60a462519ab34c8961427c247",
+  "candidate_tree": "72216288506fa0a28de1a1b85d3c6115407ad82f",
+  "request": {
+    "width": 832,
+    "height": 480,
+    "fps": 24,
+    "num_inference_steps": 1,
+    "seed": 0,
+    "duration": 4.0,
+    "flow_shift": 12,
+    "audio_flow_shift": 3.0
+  },
+  "public_input": {
+    "video": "https://cdn.hailuoai.com/prod/hailuo_demo/testsets/h3_promo_eval_ref2va/gallery/sr_v2p26_trio_seed42_20260724/inputs/297573323635_00_%E8%A7%86%E9%A2%911_YnyRbxEwio_video_20260525_163755_1927e9d3.mp4",
+    "sha256": "d6edc20ac82aa980c9cbd0b05b371f60d12dc8d018492e571b42de0086819c41"
+  },
+  "prompt": "Continue the action in the reference video with coherent motion and sound.",
+  "hardware": "One Ascend 950DT",
+  "image_id": "sha256:137f646fb163da421d90b206d7927faf27a9abe16ffb7791605e7efac7816f1a",
+  "observation": {
+    "description": "The validation-only observer wraps the context symbol bound by the VAE module and counts successful torch_npu.npu_group_norm_silu returns within encode_video.",
+    "source": "vllm_omni/diffusion/models/minimax_h3/ops/vae/group_norm_silu.py",
+    "source_sha256": "4b617b1cd5abdcdd0d9c1cc2f1c8aee0e850946f9ff6e22fceae177c8c394581",
+    "successful_fused_calls": 4900,
+    "http_status": 200,
+    "elapsed_seconds": 66.427001,
+    "size_bytes": 2028080,
+    "mp4_sha256": "af019d6036ce39cb87795492ee3bff7fd471c9a45ce4da62c3efaeb96079c9d3",
+    "api_exit": 137,
+    "validation_harness_exit": 0,
+    "matches_prior_baseline_and_candidate_mp4_byte_for_byte": true,
+    "scope": "Single instrumented candidate request. Timing is a request receipt."
+  },
+  "streams": [
+    {
+      "codec_type": "video",
+      "width": 832,
+      "height": 480,
+      "r_frame_rate": "24/1",
+      "duration": "4.458333",
+      "nb_frames": "107"
+    },
+    {
+      "codec_type": "audio",
+      "sample_rate": "32000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "4.450000",
+      "nb_frames": "141"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "sha256": "c9d13763a08930b247a3296051d78a73e11b676ee1c999250e02fef23c36e9ad",
-    "bytes": 3711
+    "sha256": "9e2fb30c27d8ceec685fc8bd6e9bd2e5d41d4c30e1f1ca9c30b38bf431ea5e37",
+    "bytes": 3887
   },
   "baseline.mp4": {
     "sha256": "af019d6036ce39cb87795492ee3bff7fd471c9a45ce4da62c3efaeb96079c9d3",
@@ -26,6 +26,10 @@
   "ref2va.json": {
     "sha256": "4707d1d92bacfd2d8dedb03b3b722e7f4fa199276a80167573cde24485bb84af",
     "bytes": 4764
+  },
+  "request-fusion-observation.json": {
+    "sha256": "9bca72571eb68109662abd1e798f2451f9baf2ce52ee96cc5120c414238cee84",
+    "bytes": 2001
   },
   "round2-actual-video-vae.sha256": {
     "sha256": "47866b1b0b2ba1c65d02a725bb9c64f8bb06808c7e35ee1812feaacc971cf432",
