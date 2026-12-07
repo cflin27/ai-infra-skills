@@ -1,0 +1,142 @@
+{
+  "target": "b92d183d419b0b353b36ad265017d1345447460e",
+  "baseline": "f0e6d4ec7ba43449a6686a968c82c1603fd5eb3c",
+  "candidate": "6502fe0aa4ac36193750f58bf0dd1f50b9cfe594",
+  "candidate_tree": "6e786a9aa19f3f60aa5d2a0946d4aed24b727d27",
+  "task": "ref2va",
+  "input": "The first four seconds of the public Ref2VA demo soundtrack, 32 kHz stereo WAV.",
+  "public_input": {
+    "video": "https://cdn.hailuoai.com/prod/hailuo_demo/testsets/h3_promo_eval_ref2va/gallery/sr_v2p26_trio_seed42_20260724/inputs/297573323635_00_%E8%A7%86%E9%A2%911_YnyRbxEwio_video_20260525_163755_1927e9d3.mp4",
+    "sha256": "d6edc20ac82aa980c9cbd0b05b371f60d12dc8d018492e571b42de0086819c41",
+    "request_wav_sha256": "47f7f51ddca5a204c0c39b21a1dfb61a77440a92c51b30b189971d9df49335f5",
+    "request_wav": {
+      "duration_seconds": 4,
+      "sample_rate_hz": 32000,
+      "channels": 2,
+      "codec": "pcm_s16le"
+    }
+  },
+  "prompt": "Create a short video that matches the pacing and ambience of the reference audio.",
+  "request": {
+    "width": 832,
+    "height": 480,
+    "fps": 24,
+    "num_inference_steps": 1,
+    "seed": 0,
+    "duration": 4.0,
+    "flow_shift": 12,
+    "audio_flow_shift": 3.0
+  },
+  "requests": {
+    "baseline": {
+      "http_status": 200,
+      "elapsed_seconds": 63.137583,
+      "bytes": 2073401,
+      "sha256": "94472dfd97383eb279b461dafa4440f30ccebc8e42acebab87d5ec0506a72dce",
+      "api_exit": 137,
+      "validation_harness_exit": 0,
+      "container_image_id": "sha256:c7b6b72db576223f51c0aa1b3da46c07aaa5068289258a7419e8e9f2445bf1ca",
+      "stage_total_seconds": 63.11,
+      "mp4_response_encode_ms": null,
+      "events": [
+        "response_completed_http_200",
+        "api_shutdown_requested",
+        "orchestrator_shutdown_wait_30s",
+        "fastapi_shutdown_complete",
+        "api_process_exit_137"
+      ]
+    },
+    "candidate": {
+      "http_status": 200,
+      "elapsed_seconds": 62.95517,
+      "bytes": 2073401,
+      "sha256": "94472dfd97383eb279b461dafa4440f30ccebc8e42acebab87d5ec0506a72dce",
+      "api_exit": 137,
+      "validation_harness_exit": 0,
+      "container_image_id": "sha256:c7b6b72db576223f51c0aa1b3da46c07aaa5068289258a7419e8e9f2445bf1ca",
+      "stage_total_seconds": 62.92,
+      "mp4_response_encode_ms": null,
+      "events": [
+        "response_completed_http_200",
+        "api_shutdown_requested",
+        "orchestrator_shutdown_wait_30s",
+        "fastapi_shutdown_complete",
+        "api_process_exit_137"
+      ]
+    }
+  },
+  "media": {
+    "baseline": {
+      "video": {
+        "codec_type": "video",
+        "width": 832,
+        "height": 480,
+        "r_frame_rate": "24/1",
+        "duration": "4.458333",
+        "nb_frames": "107",
+        "start_time": "0.000000"
+      },
+      "audio": {
+        "codec_type": "audio",
+        "sample_rate": "32000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "4.450000",
+        "nb_frames": "141",
+        "start_time": "0.000000"
+      },
+      "audio_video_end_offset_s": 0.008333
+    },
+    "candidate": {
+      "video": {
+        "codec_type": "video",
+        "width": 832,
+        "height": 480,
+        "r_frame_rate": "24/1",
+        "duration": "4.458333",
+        "nb_frames": "107",
+        "start_time": "0.000000"
+      },
+      "audio": {
+        "codec_type": "audio",
+        "sample_rate": "32000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "4.450000",
+        "nb_frames": "141",
+        "start_time": "0.000000"
+      },
+      "audio_video_end_offset_s": 0.008333
+    }
+  },
+  "decoded_comparison": {
+    "mp4_sha256": {
+      "baseline": "94472dfd97383eb279b461dafa4440f30ccebc8e42acebab87d5ec0506a72dce",
+      "candidate": "94472dfd97383eb279b461dafa4440f30ccebc8e42acebab87d5ec0506a72dce"
+    },
+    "rgb24": {
+      "samples": 128194560,
+      "different": 0,
+      "max_abs_diff": 0
+    },
+    "pcm_s16le": {
+      "samples": 284800,
+      "different": 0,
+      "max_abs_diff": 0
+    }
+  },
+  "checkpoint": {
+    "repository": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+    "mount": "same read-only snapshot within each A/B",
+    "upstream_revision": null
+  },
+  "hardware": "One Ascend 950DT",
+  "runtime": {
+    "mode": "eager",
+    "vae_parallel_mode": "tile",
+    "vae_parallel_size": 1,
+    "distributed_layerwise_offload": true,
+    "offload_all_gather": false,
+    "response": "POST /v1/videos/sync"
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "input_hashes": {
+    "ref2va-prompt.txt": {
+      "sha256": "91c1340ea893aede82312dec30a6ae8c975c1def921348fc1cc45ccc86b315dd",
+      "bytes": 3555
+    },
+    "input-audio.mp3": {
+      "sha256": "2a48d447b343b38a2c504d5281a0c97c688db0ba87931ed9282c598bd6752454",
+      "bytes": 204432
+    },
+    "input-video.mp4": {
+      "sha256": "d6edc20ac82aa980c9cbd0b05b371f60d12dc8d018492e571b42de0086819c41",
+      "bytes": 4396484
+    }
+  },
+  "test_fixture": "https://github.com/vllm-project/vllm-omni/blob/085d7dba33eca00f44753f8c4a5e11bd7c669f38/tests/e2e/accuracy/minimax_h3/test_minimax_h3_i2va_ref2va_similarity.py",
+  "cases": {
+    "1": {
+      "baseline": {
+        "sha": "f0e6d4ec7ba43449a6686a968c82c1603fd5eb3c",
+        "tree": "4897710dd09d41ecec95caa644d3872e47e1675f",
+        "seed": 0,
+        "steps": 1,
+        "request": {
+          "started_at": "2026-12-03T07:11:55.360451+00:00",
+          "e2e_seconds": 24.76213651895523,
+          "http_status": 200,
+          "content_type": "video/mp4",
+          "mp4_sha256": "ebe93c55dbc217de8ea5feddd11ecaf5df42798ccfa1539fdc9def6873d40206",
+          "mp4_bytes": 8191890,
+          "finished_at": "2026-12-03T07:12:20.127950+00:00"
+        },
+        "streams": [
+          {
+            "codec_type": "video",
+            "codec_name": "h264",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124",
+            "duration": "5.166667",
+            "sample_rate": null,
+            "channels": null,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "codec_type": "audio",
+            "codec_name": "aac",
+            "width": null,
+            "height": null,
+            "nb_frames": "163",
+            "duration": "5.175000",
+            "sample_rate": "32000",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "server_os_wait_exit": 0,
+        "environment": {
+          "framework_device_count": 8,
+          "device_names": [
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579"
+          ],
+          "torch": "2.10.0+cpu",
+          "torch_npu": "2.10.0.post7",
+          "vllm": "0.34.0+empty"
+        }
+      },
+      "candidate": {
+        "sha": "c6b6886f35646f3093957383237b176050d9b084",
+        "tree": "4ef814d8e7c305e5e486e256e7096dba44deab9d",
+        "seed": 0,
+        "steps": 1,
+        "request": {
+          "started_at": "2026-12-03T07:18:56.429761+00:00",
+          "e2e_seconds": 24.868220173055306,
+          "http_status": 200,
+          "content_type": "video/mp4",
+          "mp4_sha256": "ebe93c55dbc217de8ea5feddd11ecaf5df42798ccfa1539fdc9def6873d40206",
+          "mp4_bytes": 8191890,
+          "finished_at": "2026-12-03T07:19:21.303349+00:00"
+        },
+        "streams": [
+          {
+            "codec_type": "video",
+            "codec_name": "h264",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124",
+            "duration": "5.166667",
+            "sample_rate": null,
+            "channels": null,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "codec_type": "audio",
+            "codec_name": "aac",
+            "width": null,
+            "height": null,
+            "nb_frames": "163",
+            "duration": "5.175000",
+            "sample_rate": "32000",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "server_os_wait_exit": 0,
+        "environment": {
+          "framework_device_count": 8,
+          "device_names": [
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579"
+          ],
+          "torch": "2.10.0+cpu",
+          "torch_npu": "2.10.0.post7",
+          "vllm": "0.34.0+empty"
+        }
+      },
+      "comparison_media": {
+        "file": "baseline-vs-candidate-1nfe.mp4",
+        "sha256": "aa3cd17d3e038b0a53c9c0f9d50d62e4b6d9d606bb03fb27a6b33758fdd6b968",
+        "video": "left baseline, right candidate",
+        "audio": "baseline track; original paired MP4s are byte-identical"
+      }
+    },
+    "50": {
+      "baseline": {
+        "sha": "f0e6d4ec7ba43449a6686a968c82c1603fd5eb3c",
+        "tree": "4897710dd09d41ecec95caa644d3872e47e1675f",
+        "seed": 0,
+        "steps": 50,
+        "request": {
+          "started_at": "2026-12-03T07:35:22.930979+00:00",
+          "e2e_seconds": 307.49178597982973,
+          "http_status": 200,
+          "content_type": "video/mp4",
+          "mp4_sha256": "d43a94cb743c816478a271fce2b98e8a6efc662e2d983d340caee47c9252060d",
+          "mp4_bytes": 6519511,
+          "finished_at": "2026-12-03T07:40:30.427121+00:00"
+        },
+        "streams": [
+          {
+            "codec_type": "video",
+            "codec_name": "h264",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124",
+            "duration": "5.166667",
+            "sample_rate": null,
+            "channels": null,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "codec_type": "audio",
+            "codec_name": "aac",
+            "width": null,
+            "height": null,
+            "nb_frames": "163",
+            "duration": "5.175000",
+            "sample_rate": "32000",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "server_os_wait_exit": 0,
+        "environment": {
+          "framework_device_count": 8,
+          "device_names": [
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579"
+          ],
+          "torch": "2.10.0+cpu",
+          "torch_npu": "2.10.0.post7",
+          "vllm": "0.34.0+empty"
+        }
+      },
+      "candidate": {
+        "sha": "c6b6886f35646f3093957383237b176050d9b084",
+        "tree": "4ef814d8e7c305e5e486e256e7096dba44deab9d",
+        "seed": 0,
+        "steps": 50,
+        "request": {
+          "started_at": "2026-12-03T07:56:30.063024+00:00",
+          "e2e_seconds": 306.3865735458676,
+          "http_status": 200,
+          "content_type": "video/mp4",
+          "mp4_sha256": "d43a94cb743c816478a271fce2b98e8a6efc662e2d983d340caee47c9252060d",
+          "mp4_bytes": 6519511,
+          "finished_at": "2026-12-03T08:01:36.453939+00:00"
+        },
+        "streams": [
+          {
+            "codec_type": "video",
+            "codec_name": "h264",
+            "width": 1344,
+            "height": 768,
+            "nb_frames": "124",
+            "duration": "5.166667",
+            "sample_rate": null,
+            "channels": null,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "codec_type": "audio",
+            "codec_name": "aac",
+            "width": null,
+            "height": null,
+            "nb_frames": "163",
+            "duration": "5.175000",
+            "sample_rate": "32000",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "server_os_wait_exit": 0,
+        "environment": {
+          "framework_device_count": 8,
+          "device_names": [
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579",
+            "Ascend950PR_9579"
+          ],
+          "torch": "2.10.0+cpu",
+          "torch_npu": "2.10.0.post7",
+          "vllm": "0.34.0+empty"
+        }
+      },
+      "comparison_media": {
+        "file": "baseline-vs-candidate-50nfe.mp4",
+        "sha256": "f93ad1f7948541f6796b3ce4c0fa24e27e7632ff8fa14fe5788c1903d21213f8",
+        "video": "left baseline, right candidate",
+        "audio": "baseline track; original paired MP4s are byte-identical"
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "frame_alignment",
+      "result": "passed",
+      "frames": 124,
+      "frame_rate": "24/1"
+    },
+    {
+      "name": "video_1nfe_bitwise",
+      "result": "passed",
+      "max_abs_diff": 0,
+      "psnr_db": Infinity,
+      "ssim_mean": 1.0
+    },
+    {
+      "name": "audio_1nfe_bitwise",
+      "result": "passed",
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "video_50nfe_bitwise",
+      "result": "passed",
+      "max_abs_diff": 0,
+      "psnr_db": Infinity,
+      "ssim_mean": 1.0
+    },
+    {
+      "name": "audio_50nfe_bitwise",
+      "result": "passed",
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "reference_latent_cross_arm",
+      "result": "passed",
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "silence_latent_cross_arm",
+      "result": "passed",
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "e2e_1nfe_reference_latent_cross_arm",
+      "result": "passed",
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "e2e_50nfe_reference_latent_cross_arm",
+      "result": "passed",
+      "max_abs_diff": 0.0
+    },
+    {
+      "name": "candidate_encoder_staging_hit",
+      "result": "passed"
+    },
+    {
+      "name": "baseline_whole_component_path",
+      "result": "passed"
+    },
+    {
+      "name": "delivery_1nfe_size",
+      "result": "passed",
+      "bytes": 3561624
+    },
+    {
+      "name": "delivery_50nfe_size",
+      "result": "passed",
+      "bytes": 2581358
+    }
+  ],
+  "staging": {
+    "baseline": {
+      "window_count": 9,
+      "audio_encoding_windows": 0,
+      "component_windows": 9,
+      "encode_calls": 2,
+      "audio_window_decoder_on_cpu": null,
+      "component_window_decoder_on_cpu": false,
+      "audio_window_encoder_placement": [],
+      "audio_window_scope_used": false,
+      "encode_decoder_on_cpu": false,
+      "encode_encoder_stager": false,
+      "encode_whole_stager": true
+    },
+    "candidate": {
+      "window_count": 9,
+      "audio_encoding_windows": 1,
+      "component_windows": 8,
+      "encode_calls": 2,
+      "audio_window_decoder_on_cpu": true,
+      "component_window_decoder_on_cpu": false,
+      "audio_window_encoder_placement": [
+        "[\"npu:0\"]"
+      ],
+      "audio_window_scope_used": true,
+      "encode_decoder_on_cpu": true,
+      "encode_encoder_stager": true,
+      "encode_whole_stager": false
+    },
+    "candidate_hit": true,
+    "baseline_whole_component_path": true
+  },
+  "50_nfe_memory": {
+    "baseline": {
+      "records": 8,
+      "peak_allocated_max": 19838429184,
+      "peak_reserved_max": 21191720960,
+      "by_rank": {
+        "0": {
+          "peak_allocated": 19838429184,
+          "peak_reserved": 21191720960,
+          "device_sync_seconds": 306.9612368280068
+        },
+        "1": {
+          "peak_allocated": 19785787392,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.9153518360108
+        },
+        "2": {
+          "peak_allocated": 19785787392,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.91530941496603
+        },
+        "3": {
+          "peak_allocated": 19785787392,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.91555537097156
+        },
+        "4": {
+          "peak_allocated": 19766163968,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.91546330880374
+        },
+        "5": {
+          "peak_allocated": 19766163968,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.91561778308824
+        },
+        "6": {
+          "peak_allocated": 19766163968,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.91670429403894
+        },
+        "7": {
+          "peak_allocated": 19766163968,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.9155559220817
+        }
+      }
+    },
+    "candidate": {
+      "records": 8,
+      "peak_allocated_max": 19838429184,
+      "peak_reserved_max": 21191720960,
+      "by_rank": {
+        "0": {
+          "peak_allocated": 19838429184,
+          "peak_reserved": 21191720960,
+          "device_sync_seconds": 306.3290266760159
+        },
+        "1": {
+          "peak_allocated": 19785787392,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.28292546002194
+        },
+        "2": {
+          "peak_allocated": 19785787392,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.2829905410763
+        },
+        "3": {
+          "peak_allocated": 19785787392,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.2870349169243
+        },
+        "4": {
+          "peak_allocated": 19766163968,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.28297040006146
+        },
+        "5": {
+          "peak_allocated": 19766163968,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.2831509548705
+        },
+        "6": {
+          "peak_allocated": 19766163968,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.28331822995096
+        },
+        "7": {
+          "peak_allocated": 19766163968,
+          "peak_reserved": 21189623808,
+          "device_sync_seconds": 306.2830659430474
+        }
+      }
+    },
+    "relative_peak_allocated": 0.0,
+    "relative_peak_reserved": 0.0
+  }
+}

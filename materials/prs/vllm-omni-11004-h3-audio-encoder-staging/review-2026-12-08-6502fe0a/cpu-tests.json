@@ -1,0 +1,12 @@
+{
+  "passed": 20,
+  "failed": 0,
+  "exit": 0,
+  "accelerator_device_mounts": 0,
+  "predecessor_negative_control": {
+    "passed": 0,
+    "failed": 19,
+    "exit": 1,
+    "first_error": "aclInit 507008"
+  }
+}

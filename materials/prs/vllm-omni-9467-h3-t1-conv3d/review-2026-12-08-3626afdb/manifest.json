@@ -1,0 +1,30 @@
+{
+  "README.md": {
+    "sha256": "f881fa6bd8c8ada709a6194211ec551d80b8b2eb14804a0cbdf2f81a5f18064a",
+    "bytes": 3181
+  },
+  "baseline.mp4": {
+    "sha256": "22a6913534b29f065691adac08eb214879b278eefa1e962aaeb2ac397cf800b1",
+    "bytes": 4595668
+  },
+  "candidate.mp4": {
+    "sha256": "22a6913534b29f065691adac08eb214879b278eefa1e962aaeb2ac397cf800b1",
+    "bytes": 4595668
+  },
+  "comparison.mp4": {
+    "sha256": "ba5400f99915e6c0c857e6fbd4f9985800bee00c405b363846eaa4022afd77d9",
+    "bytes": 2838887
+  },
+  "component.json": {
+    "sha256": "c54697a7651c6a48bb66f3bf7f6e3d3137045e490d452ecc15f1a16d3a735d53",
+    "bytes": 8609
+  },
+  "cpu-tests.json": {
+    "sha256": "d59bd1db07a4e4ea60e17a4162e34d1be679cab1d04f4dc3b16ac16213247783",
+    "bytes": 81
+  },
+  "ref2va.json": {
+    "sha256": "47196e5192ffccba1fdcaf67e1ad5abd3d6d1e9df054a8d24c77825ffcfaf987",
+    "bytes": 4330
+  }
+}

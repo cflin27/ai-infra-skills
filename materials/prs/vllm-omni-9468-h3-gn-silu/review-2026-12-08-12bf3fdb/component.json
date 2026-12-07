@@ -1,0 +1,308 @@
+{
+  "candidate_head": "12bf3fdbe56dc5c60a462519ab34c8961427c247",
+  "candidate_tree": "72216288506fa0a28de1a1b85d3c6115407ad82f",
+  "timing_candidate_head": "8ed427cf3702c2355f084f06f6fd3e1769c930f2",
+  "base": "b7bbfbdb4f2b3c070d9632043ea6cd2b1c601270",
+  "block_order": [
+    "base-A",
+    "pr-B",
+    "pr-C",
+    "base-D"
+  ],
+  "synchronized_timer": "wall clock after device synchronization through final device synchronization",
+  "peak_memory": "device allocator, reset per sample, bytes",
+  "blocks": {
+    "base-A": {
+      "arm": "baseline",
+      "device": "Ascend950DT_9572",
+      "torch": "2.10.0+cpu",
+      "torch_npu": "2.10.0.post7",
+      "samples": [
+        {
+          "sample": 0,
+          "kind": "warmup",
+          "wall_ms": 24603.72743010521,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 5530189824,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 1,
+          "kind": "measured",
+          "wall_ms": 24153.807050082833,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 5530189824,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 2,
+          "kind": "measured",
+          "wall_ms": 24151.703580049798,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 5530189824,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 3,
+          "kind": "measured",
+          "wall_ms": 24153.34601001814,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 5530189824,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        }
+      ],
+      "mean_measured_ms": 24152.95221338359,
+      "range_measured_ms": [
+        24151.703580049798,
+        24153.807050082833
+      ]
+    },
+    "pr-B": {
+      "arm": "candidate",
+      "device": "Ascend950DT_9572",
+      "torch": "2.10.0+cpu",
+      "torch_npu": "2.10.0.post7",
+      "samples": [
+        {
+          "sample": 0,
+          "kind": "warmup",
+          "wall_ms": 24230.642349924892,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 6159335424,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 1,
+          "kind": "measured",
+          "wall_ms": 23748.75858006999,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 6159335424,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 2,
+          "kind": "measured",
+          "wall_ms": 23747.49167007394,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 6159335424,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 3,
+          "kind": "measured",
+          "wall_ms": 23747.255789814517,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 6159335424,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        }
+      ],
+      "mean_measured_ms": 23747.835346652817,
+      "range_measured_ms": [
+        23747.255789814517,
+        23748.75858006999
+      ]
+    },
+    "pr-C": {
+      "arm": "candidate",
+      "device": "Ascend950DT_9572",
+      "torch": "2.10.0+cpu",
+      "torch_npu": "2.10.0.post7",
+      "samples": [
+        {
+          "sample": 0,
+          "kind": "warmup",
+          "wall_ms": 24220.947889843956,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 6159335424,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 1,
+          "kind": "measured",
+          "wall_ms": 23746.30772997625,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 6159335424,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 2,
+          "kind": "measured",
+          "wall_ms": 23746.082999976352,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 6159335424,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 3,
+          "kind": "measured",
+          "wall_ms": 23750.048639951274,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 6159335424,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        }
+      ],
+      "mean_measured_ms": 23747.479789967958,
+      "range_measured_ms": [
+        23746.082999976352,
+        23750.048639951274
+      ]
+    },
+    "base-D": {
+      "arm": "baseline",
+      "device": "Ascend950DT_9572",
+      "torch": "2.10.0+cpu",
+      "torch_npu": "2.10.0.post7",
+      "samples": [
+        {
+          "sample": 0,
+          "kind": "warmup",
+          "wall_ms": 24638.015400152653,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 5530189824,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 1,
+          "kind": "measured",
+          "wall_ms": 24149.53894005157,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 5530189824,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 2,
+          "kind": "measured",
+          "wall_ms": 24147.227269830182,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 5530189824,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        },
+        {
+          "sample": 3,
+          "kind": "measured",
+          "wall_ms": 24148.555650142953,
+          "hits": null,
+          "allocated_before": 721352192,
+          "peak_allocated": 5370456064,
+          "peak_reserved": 5530189824,
+          "shape": [
+            37296,
+            96
+          ],
+          "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+        }
+      ],
+      "mean_measured_ms": 24148.440620008234,
+      "range_measured_ms": [
+        24147.227269830182,
+        24149.53894005157
+      ]
+    }
+  },
+  "separate_instrumented_fast_path_probe": [
+    {
+      "sample": 0,
+      "kind": "probe",
+      "wall_ms": 24253.752569900826,
+      "hits": 5600,
+      "allocated_before": 721352192,
+      "peak_allocated": 5370456064,
+      "peak_reserved": 6159335424,
+      "shape": [
+        37296,
+        96
+      ],
+      "sha256": "ea03d78144477946a1ebd61d86b320065ee724945449f03271fa76dee8122f58"
+    }
+  ]
+}
