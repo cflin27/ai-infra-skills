@@ -1,4 +1,9 @@
-# Push Preview: iskill-archive Content
+# Push Preview: AI Infra Skills
+
+## Cross-project local use
+
+Documents user-level skill discovery, one checkout for multiple projects, and
+the path for promoting reproducible lessons into existing skills.
 
 ## Cache-DiT Contribution Workflow
 

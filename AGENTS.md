@@ -1,4 +1,4 @@
-# iskill-archive
+# AI Infra Skills
 
 This repository archives reusable agent skills and public contribution material.
 It is fully open-source. Keep this file short and maintain it as the primary
