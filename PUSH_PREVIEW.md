@@ -2,9 +2,9 @@
 
 ## PR workflow improvement checkpoint
 
-Adds PR URL intake and a round-end checkpoint that applies evidence-backed
-improvements to the appropriate workflow. A confirmed merge triggers the full
-retrospective and deduplicates it by merge SHA.
+PR URL intake includes one workflow review at the completed delivery milestone.
+A later verified merge adds new evidence and lessons to the existing record.
+Intermediate handoffs record progress and evidence.
 
 ## Cross-project local use
 

@@ -34,12 +34,12 @@ in `materials/prs/<topic>/README.md`.
    evidence and prepare a concise reply or PR description as needed. Publish
    those updates when authorized. Treat readiness for merge as the default
    endpoint. Merge only with explicit authorization.
-7. Before handing back an execution round, run the
-   [workflow improvement checkpoint](references/review-loop.md#workflow-improvement-checkpoint).
-   Apply supported improvements to the relevant workflow in the same task.
-   When a tracked PR is observed merged, complete the
-   [post-merge retrospective](references/review-loop.md#post-merge-retrospective),
-   including when a subsequent session or scheduled check first detects it.
+7. Run the [workflow improvement checkpoint](references/review-loop.md#workflow-improvement-checkpoint)
+   once at the requested delivery milestone. Use merge readiness by default.
+   If the task includes merging, use the verified merge instead. Record progress
+   and evidence at intermediate handoffs. When a tracked PR later merges, follow
+   the [post-merge retrospective](references/review-loop.md#post-merge-retrospective)
+   and carry forward the completed delivery checkpoint.
 
 ## Communication Rules
 

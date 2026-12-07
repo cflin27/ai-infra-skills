@@ -45,8 +45,11 @@ Use this shape:
 
 ## Workflow improvement checkpoint
 
-Run this before the final handoff for an execution round, including one that
-ends waiting for review, devices, or upstream merge.
+Run this once when the full requested PR iteration reaches its agreed endpoint.
+For work toward merge readiness, the required changes, validation, and review
+must be complete. If the agreed endpoint is a merge, review the workflow after
+that merge is verified. During fixes, experiments, reviews, or waits, append
+evidence and the next action to the existing work item.
 
 - Identify any observed repeatable miss or bottleneck from the review, test,
   experiment, or execution record. State the earlier signal, the concrete
@@ -61,9 +64,11 @@ ends waiting for review, devices, or upstream merge.
   Preserve unrelated edits and stage only this task's diff. Where publication
   is authorized, check the destination and staged content, push, then read
   back the remote revision. Otherwise record the local update and its location.
-- When a checkpoint produces no supported change, leave the skill untouched.
-  If awaiting merge, retain the handoff and use the existing tracking
-  mechanism when configured. A later merge check should reuse the same work item.
+- Record the completed scope and final validated head in the work item, even
+  when there is no supported change. Resume pending publication from that record.
+  Repeat the checkpoint only when materially new feedback or scope leads to a
+  newly completed iteration. Keep tracking an expected merge through the
+  existing tracking mechanism when configured.
 
 ## Post-merge retrospective
 
@@ -81,9 +86,12 @@ ends waiting for review, devices, or upstream merge.
   methods. Reconcile run ownership and any task-specific polling before closing.
 - Record the platform merger if applicable. Use upstream repository, PR
   number, and merge SHA to avoid repeating a completed retrospective.
-  Resume any pending publication from the existing record. Apply new lessons
-  through the [workflow improvement checkpoint](#workflow-improvement-checkpoint).
-  Retain only public-safe material in public archives.
+  If a delivery checkpoint already covers this work, append the merge facts,
+  subsequent maintainer feedback, and any new evidence to the same record.
+  Apply only new lessons through the
+  [workflow improvement checkpoint](#workflow-improvement-checkpoint).
+  Resume any pending publication from the existing record. Retain only
+  public-safe material in public archives.
 
 A distilled public record can include:
 

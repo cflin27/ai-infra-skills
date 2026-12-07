@@ -22,9 +22,10 @@ and fixtures through the task context.
 
 > Use `$open-pr-maintenance` to iterate this PR: `<PR URL>`.
 
-The skill resolves the PR, applies project acceptance gates, and works toward
-merge readiness. Each execution round includes a workflow improvement checkpoint.
-When a tracked merge is confirmed, the skill also completes the retrospective.
+The skill resolves the PR and applies project acceptance gates. The workflow
+review runs once when the requested PR iteration is complete. This is usually
+merge readiness, or the verified merge if the task includes merging. A later
+merge adds any new facts or lessons to the same record.
 
 ## Updates
 
