@@ -1,0 +1,16 @@
+{
+  "head": "623526666bead57bb7a7c9737dde228d26161a20",
+  "previous": "6502fe0aa4ac36193750f58bf0dd1f50b9cfe594",
+  "test_path": "tests/diffusion/models/minimax_h3/test_minimax_h3_audio_split_residency.py",
+  "accelerator_devices": 0,
+  "head_passed": 24,
+  "old_vae_regression_failures": [
+    "test_dual_registered_module_falls_back_to_whole_staging[pre_block-dec_in_proj]",
+    "test_dual_registered_module_falls_back_to_whole_staging[mean_proj-logs_proj]",
+    "test_dual_registered_module_falls_back_to_whole_staging[preprocess_proj-dec_in_proj]"
+  ],
+  "old_vae_passed": 1,
+  "old_vae_deselected": 20,
+  "file_sha256": "867567086feb295e079a488556205a9d9ce66d4f4f2893d9a3ef239188683dc0",
+  "head_vae_sha256": "28c35e92c954c3da695803499062bdb15d188d99c6948d1b59e7865f812ced35"
+}

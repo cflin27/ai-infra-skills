@@ -1,0 +1,138 @@
+{
+  "head": "623526666bead57bb7a7c9737dde228d26161a20",
+  "head_vae_sha256": "28c35e92c954c3da695803499062bdb15d188d99c6948d1b59e7865f812ced35",
+  "previous": "6502fe0aa4ac36193750f58bf0dd1f50b9cfe594",
+  "runtime": "Ascend950DT_9572, PyTorch 2.10.0+cpu, torch-npu 2.10.0.post7",
+  "image_id": "sha256:c7b6b72db576223f51c0aa1b3da46c07aaa5068289258a7419e8e9f2445bf1ca",
+  "checkpoint_layout": {
+    "direct_registered_count": 6,
+    "named_child_count": 6,
+    "split_staging": true
+  },
+  "reference_wave_seconds": 4,
+  "sample_rate_hz": 32000,
+  "channels": 2,
+  "previous_journal": {
+    "warmup": [
+      {
+        "sample": 0,
+        "kind": "warmup",
+        "wall_ms": 515.6986099900678,
+        "hits": null,
+        "allocated_before": 0,
+        "peak_allocated": 675282944,
+        "peak_reserved": 683671552,
+        "shape": [
+          320,
+          32
+        ],
+        "sha256": "96371822506750028052345eb75405b3553694478b6bf3e928bb0e034ad47c2b"
+      }
+    ],
+    "samples": [
+      {
+        "sample": 1,
+        "kind": "measured",
+        "wall_ms": 45.710280071944,
+        "hits": null,
+        "allocated_before": 0,
+        "peak_allocated": 675282944,
+        "peak_reserved": 683671552,
+        "shape": [
+          320,
+          32
+        ],
+        "sha256": "96371822506750028052345eb75405b3553694478b6bf3e928bb0e034ad47c2b"
+      },
+      {
+        "sample": 2,
+        "kind": "measured",
+        "wall_ms": 45.28578999452293,
+        "hits": null,
+        "allocated_before": 0,
+        "peak_allocated": 675282944,
+        "peak_reserved": 683671552,
+        "shape": [
+          320,
+          32
+        ],
+        "sha256": "96371822506750028052345eb75405b3553694478b6bf3e928bb0e034ad47c2b"
+      },
+      {
+        "sample": 3,
+        "kind": "measured",
+        "wall_ms": 44.651829986833036,
+        "hits": null,
+        "allocated_before": 0,
+        "peak_allocated": 675282944,
+        "peak_reserved": 683671552,
+        "shape": [
+          320,
+          32
+        ],
+        "sha256": "96371822506750028052345eb75405b3553694478b6bf3e928bb0e034ad47c2b"
+      }
+    ],
+    "mean_ms": 45.21596668443332,
+    "median_ms": 45.28578999452293,
+    "stdev_ms": 0.5326683927564626
+  },
+  "head_samples": [
+    {
+      "sample": 0,
+      "kind": "warmup",
+      "wall_ms": 544.6104099974036,
+      "hits": null,
+      "allocated_before": 0,
+      "peak_allocated": 675282944,
+      "peak_reserved": 683671552,
+      "shape": [
+        320,
+        32
+      ],
+      "sha256": "96371822506750028052345eb75405b3553694478b6bf3e928bb0e034ad47c2b"
+    },
+    {
+      "sample": 1,
+      "kind": "measured",
+      "wall_ms": 49.14764000568539,
+      "hits": null,
+      "allocated_before": 0,
+      "peak_allocated": 675282944,
+      "peak_reserved": 683671552,
+      "shape": [
+        320,
+        32
+      ],
+      "sha256": "96371822506750028052345eb75405b3553694478b6bf3e928bb0e034ad47c2b"
+    },
+    {
+      "sample": 2,
+      "kind": "measured",
+      "wall_ms": 49.13924995344132,
+      "hits": null,
+      "allocated_before": 0,
+      "peak_allocated": 675282944,
+      "peak_reserved": 683671552,
+      "shape": [
+        320,
+        32
+      ],
+      "sha256": "96371822506750028052345eb75405b3553694478b6bf3e928bb0e034ad47c2b"
+    },
+    {
+      "sample": 3,
+      "kind": "measured",
+      "wall_ms": 48.75121999066323,
+      "hits": null,
+      "allocated_before": 0,
+      "peak_allocated": 675282944,
+      "peak_reserved": 683671552,
+      "shape": [
+        320,
+        32
+      ],
+      "sha256": "96371822506750028052345eb75405b3553694478b6bf3e928bb0e034ad47c2b"
+    }
+  ]
+}

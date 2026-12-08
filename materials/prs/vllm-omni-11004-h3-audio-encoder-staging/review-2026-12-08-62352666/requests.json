@@ -1,0 +1,77 @@
+{
+  "task": "ref2va",
+  "runtime": "Ascend950DT_9572, PyTorch 2.10.0+cpu, torch-npu 2.10.0.post7",
+  "image_id": "sha256:c7b6b72db576223f51c0aa1b3da46c07aaa5068289258a7419e8e9f2445bf1ca",
+  "image_digest": "quay.io/ascend/vllm-omni@sha256:27ac0e165d82f5569ceca32eae64ac0144d8ac9a956a77e1abf54f67b46b24b6",
+  "model": "MiniMax-H3 Ref2VA",
+  "video_source_sha256": "d6edc20ac82aa980c9cbd0b05b371f60d12dc8d018492e571b42de0086819c41",
+  "uploaded_frame_sha256": "6708e91eddf58dc2d23a80be4399c36b651f05c85570b075c2a9063af99f4b4c",
+  "uploaded_audio_sha256": "47f7f51ddca5a204c0c39b21a1dfb61a77440a92c51b30b189971d9df49335f5",
+  "request": {
+    "width": 832,
+    "height": 480,
+    "fps": 24,
+    "num_inference_steps": 1,
+    "seed": 0,
+    "duration": 4.0,
+    "flow_shift": 12,
+    "audio_flow_shift": 3.0
+  },
+  "previous": {
+    "revision": "6502fe0aa4ac36193750f58bf0dd1f50b9cfe594",
+    "http": 200,
+    "request_wall_seconds": 24.740326,
+    "bytes": 2605534,
+    "mp4_sha256": "99737201586172baba483b5caca5d91ab61ef6aa20dc73904ca16c33bcd6a3c5",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 832,
+        "height": 480,
+        "r_frame_rate": "24/1",
+        "duration": "4.458333",
+        "nb_frames": "107"
+      },
+      {
+        "codec_type": "audio",
+        "sample_rate": "32000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "4.450000",
+        "nb_frames": "141"
+      }
+    ],
+    "api_exit": 137
+  },
+  "head": {
+    "revision": "623526666bead57bb7a7c9737dde228d26161a20",
+    "http": 200,
+    "request_wall_seconds": 26.517574,
+    "bytes": 2605534,
+    "mp4_sha256": "99737201586172baba483b5caca5d91ab61ef6aa20dc73904ca16c33bcd6a3c5",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 832,
+        "height": 480,
+        "r_frame_rate": "24/1",
+        "duration": "4.458333",
+        "nb_frames": "107"
+      },
+      {
+        "codec_type": "audio",
+        "sample_rate": "32000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "4.450000",
+        "nb_frames": "141"
+      }
+    ],
+    "api_exit": 137
+  },
+  "launcher_exit": {
+    "previous": 0,
+    "head": 0
+  },
+  "device_released": true
+}
