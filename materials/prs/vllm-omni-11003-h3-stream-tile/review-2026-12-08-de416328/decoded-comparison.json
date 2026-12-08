@@ -1,0 +1,16 @@
+{
+  "mp4_sha256": {
+    "baseline": "8a8ff849c9a19945d04a6fb85f9d5e49abb10484829390597c9c177f1190b20c",
+    "candidate": "8a8ff849c9a19945d04a6fb85f9d5e49abb10484829390597c9c177f1190b20c"
+  },
+  "rgb24": {
+    "samples": 128194560,
+    "different": 0,
+    "max_abs_diff": 0
+  },
+  "pcm_s16le": {
+    "samples": 284800,
+    "different": 0,
+    "max_abs_diff": 0
+  }
+}
