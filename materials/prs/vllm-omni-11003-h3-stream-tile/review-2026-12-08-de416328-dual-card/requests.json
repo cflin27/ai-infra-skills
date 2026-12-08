@@ -1,0 +1,78 @@
+{
+  "identity": {
+    "head": "de4163285ee832b0acb0a8beeb440f36f297f1e5",
+    "tree": "a5585c40e4bbe60fa1945e0853d3f173f6f14475",
+    "merge_base": "085d7dba33eca00f44753f8c4a5e11bd7c669f38",
+    "vae_sha256": "bd41db0a1a721c41b59550383a2c949b518c7f7cab9fe4fa06c2f7b8c80df701"
+  },
+  "image_sha256": "c7b6b72db576223f51c0aa1b3da46c07aaa5068289258a7419e8e9f2445bf1ca",
+  "public_input_sha256": "d6edc20ac82aa980c9cbd0b05b371f60d12dc8d018492e571b42de0086819c41",
+  "request": {
+    "width": 832,
+    "height": 480,
+    "fps": 24,
+    "seed": 3101,
+    "NFE": 1,
+    "requested_duration_s": 4.0,
+    "flow_shift": 12,
+    "audio_flow_shift": 3.0
+  },
+  "public_input_url": "https://cdn.hailuoai.com/prod/hailuo_demo/testsets/h3_promo_eval_ref2va/gallery/sr_v2p26_trio_seed42_20260724/inputs/297573323635_00_%E8%A7%86%E9%A2%911_YnyRbxEwio_video_20260525_163755_1927e9d3.mp4",
+  "accelerator": "2 Ascend 950DT",
+  "parallelism": {
+    "usp": 2,
+    "text_encoder_tp": 2,
+    "vae_patch": 2
+  },
+  "npu_gather_chunk_bytes": 1720320,
+  "requests_per_arm": 1,
+  "transport": "Same test-only synchronous contiguous HCCL gather chunking in both arms",
+  "preprocessed_reference_shape": [
+    107,
+    768,
+    1344,
+    3
+  ],
+  "candidate_stream_ranks": [
+    0,
+    1
+  ],
+  "media": [
+    {
+      "codec_type": "video",
+      "width": 832,
+      "height": 480,
+      "r_frame_rate": "24/1",
+      "duration": "4.458333",
+      "nb_frames": "107"
+    },
+    {
+      "codec_type": "audio",
+      "sample_rate": "32000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "4.450000",
+      "nb_frames": "141"
+    }
+  ],
+  "baseline": {
+    "VLLM_OMNI_H3_VAE_STREAM_TILE": 0,
+    "http": 200,
+    "request_seconds": 52.064414,
+    "bytes": 3987906,
+    "api_exit": 137,
+    "launcher_exit": 0,
+    "container_removed": true,
+    "devices_released": true
+  },
+  "candidate": {
+    "VLLM_OMNI_H3_VAE_STREAM_TILE": 1,
+    "http": 200,
+    "request_seconds": 51.721397,
+    "bytes": 3987906,
+    "api_exit": 137,
+    "launcher_exit": 0,
+    "container_removed": true,
+    "devices_released": true
+  }
+}
