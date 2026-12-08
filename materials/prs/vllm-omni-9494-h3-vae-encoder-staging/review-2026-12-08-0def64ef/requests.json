@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "base": "b7bbfbdb4f2b3c070d9632043ea6cd2b1c601270",
+    "head": "0def64ef7ee5b6eb4d593ae16f1345365bbb0a5b",
+    "head_tree": "efda717e7af980575fd50b013656da922c9f308e"
+  },
+  "accelerator": "Ascend 950DT, one card",
+  "public_input_sha256": "d6edc20ac82aa980c9cbd0b05b371f60d12dc8d018492e571b42de0086819c41",
+  "request": {
+    "width": 832,
+    "height": 480,
+    "fps": 24,
+    "seed": 3101,
+    "NFE": 1,
+    "requested_duration_s": 4,
+    "flow_shift": 12,
+    "audio_flow_shift": 3
+  },
+  "runs": {
+    "baseline": {
+      "http": 200,
+      "wall_seconds": 62.28479,
+      "output_bytes": 3991803,
+      "output_sha256": "aafb8da9491175d737d6592c7dfe6847e0e2dedac79ea89aea83e0a4d2a38d1e",
+      "api_exit": 137
+    },
+    "candidate": {
+      "http": 200,
+      "wall_seconds": 61.339083,
+      "output_bytes": 3991803,
+      "output_sha256": "aafb8da9491175d737d6592c7dfe6847e0e2dedac79ea89aea83e0a4d2a38d1e",
+      "api_exit": 137
+    }
+  },
+  "runtime_image_sha256": "137f646fb163da421d90b206d7927faf27a9abe16ffb7791605e7efac7816f1a",
+  "public_checkpoint": "MiniMaxAI/MiniMax-H3"
+}

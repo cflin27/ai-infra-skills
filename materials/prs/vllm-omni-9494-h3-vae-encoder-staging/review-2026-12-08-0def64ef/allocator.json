@@ -1,0 +1,214 @@
+{
+  "identity": {
+    "base": "b7bbfbdb4f2b3c070d9632043ea6cd2b1c601270",
+    "head": "0def64ef7ee5b6eb4d593ae16f1345365bbb0a5b",
+    "head_tree": "efda717e7af980575fd50b013656da922c9f308e"
+  },
+  "protocol": "One instrumented 1 NFE request per arm on one Ascend 950DT. The force arm calls the existing release helper after encoding, before conditioning broadcast. Counters measure the process allocator.",
+  "lanes": {
+    "base-keep": {
+      "samples": [
+        {
+          "allocated": 2816389632,
+          "device_free": 91508887552,
+          "device_total": 98515812352,
+          "peak_allocated": 5942091776,
+          "peak_reserved": 6064963584,
+          "reserved": 6064963584,
+          "stage": "media_enter",
+          "elapsed_ns": 0
+        },
+        {
+          "allocated": 2816389632,
+          "cache_type": "BoundedAllocatorCache",
+          "device_free": 79639007232,
+          "device_total": 98515812352,
+          "peak_allocated": 17666541568,
+          "peak_reserved": 17834180608,
+          "reference_present": true,
+          "reserved": 17834180608,
+          "stage": "media_before_release",
+          "elapsed_ns": 21781357530
+        },
+        {
+          "allocated": 2816389632,
+          "arm": "keep",
+          "device_free": 79639007232,
+          "device_total": 98515812352,
+          "peak_allocated": 17666541568,
+          "peak_reserved": 17834180608,
+          "reserved": 17834180608,
+          "stage": "media_after_release",
+          "elapsed_ns": 21782058120
+        },
+        {
+          "allocated": 2828822016,
+          "device_free": 79636910080,
+          "device_total": 98515812352,
+          "method": "diffuse",
+          "peak_allocated": 17666541568,
+          "peak_reserved": 17834180608,
+          "reserved": 17834180608,
+          "stage": "denoise_enter",
+          "elapsed_ns": 21793206760
+        },
+        {
+          "allocated": 2862754816,
+          "device_free": 79605452800,
+          "device_total": 98515812352,
+          "method": "diffuse",
+          "peak_allocated": 10276536832,
+          "peak_reserved": 17840472064,
+          "reserved": 17840472064,
+          "stage": "denoise_exit",
+          "elapsed_ns": 47127496680
+        }
+      ],
+      "laneexit": 0,
+      "http": {
+        "code": 200,
+        "seconds": 61.860925,
+        "bytes": 2028080
+      },
+      "output_sha256": "af019d6036ce39cb87795492ee3bff7fd471c9a45ce4da62c3efaeb96079c9d3",
+      "apiexit": 137
+    },
+    "head-keep": {
+      "samples": [
+        {
+          "allocated": 2816389632,
+          "device_free": 91508842496,
+          "device_total": 98515812352,
+          "peak_allocated": 5942091776,
+          "peak_reserved": 6064963584,
+          "reserved": 6064963584,
+          "stage": "media_enter",
+          "elapsed_ns": 0
+        },
+        {
+          "allocated": 2816389632,
+          "cache_type": "BoundedAllocatorCache",
+          "device_free": 89327804416,
+          "device_total": 98515812352,
+          "peak_allocated": 7972407808,
+          "peak_reserved": 8145338368,
+          "reference_present": true,
+          "reserved": 8145338368,
+          "stage": "media_before_release",
+          "elapsed_ns": 21379047240
+        },
+        {
+          "allocated": 2816389632,
+          "arm": "keep",
+          "device_free": 89327804416,
+          "device_total": 98515812352,
+          "peak_allocated": 7972407808,
+          "peak_reserved": 8145338368,
+          "reserved": 8145338368,
+          "stage": "media_after_release",
+          "elapsed_ns": 21379706100
+        },
+        {
+          "allocated": 2828822016,
+          "device_free": 89325707264,
+          "device_total": 98515812352,
+          "method": "diffuse",
+          "peak_allocated": 7972407808,
+          "peak_reserved": 8145338368,
+          "reserved": 8145338368,
+          "stage": "denoise_enter",
+          "elapsed_ns": 21390695580
+        },
+        {
+          "allocated": 2862754816,
+          "device_free": 86630928384,
+          "device_total": 98515812352,
+          "method": "diffuse",
+          "peak_allocated": 10276536832,
+          "peak_reserved": 10815012864,
+          "reserved": 10815012864,
+          "stage": "denoise_exit",
+          "elapsed_ns": 46957351700
+        }
+      ],
+      "laneexit": 0,
+      "http": {
+        "code": 200,
+        "seconds": 58.407898,
+        "bytes": 2028080
+      },
+      "output_sha256": "af019d6036ce39cb87795492ee3bff7fd471c9a45ce4da62c3efaeb96079c9d3",
+      "apiexit": 137
+    },
+    "head-force": {
+      "samples": [
+        {
+          "allocated": 2816389632,
+          "device_free": 91508903936,
+          "device_total": 98515812352,
+          "peak_allocated": 5942091776,
+          "peak_reserved": 6064963584,
+          "reserved": 6064963584,
+          "stage": "media_enter",
+          "elapsed_ns": 0
+        },
+        {
+          "allocated": 2816389632,
+          "cache_type": "BoundedAllocatorCache",
+          "device_free": 89327865856,
+          "device_total": 98515812352,
+          "peak_allocated": 7972407808,
+          "peak_reserved": 8145338368,
+          "reference_present": true,
+          "reserved": 8145338368,
+          "stage": "media_before_release",
+          "elapsed_ns": 21662175270
+        },
+        {
+          "allocated": 2816389632,
+          "arm": "force",
+          "device_free": 94639951872,
+          "device_total": 98515812352,
+          "peak_allocated": 7972407808,
+          "peak_reserved": 8145338368,
+          "reserved": 2833252352,
+          "stage": "media_after_release",
+          "elapsed_ns": 21733101660
+        },
+        {
+          "allocated": 2828822016,
+          "device_free": 94616883200,
+          "device_total": 98515812352,
+          "method": "diffuse",
+          "peak_allocated": 7972407808,
+          "peak_reserved": 8145338368,
+          "reserved": 2854223872,
+          "stage": "denoise_enter",
+          "elapsed_ns": 21745819340
+        },
+        {
+          "allocated": 2862754816,
+          "device_free": 86630928384,
+          "device_total": 98515812352,
+          "method": "diffuse",
+          "peak_allocated": 10276536832,
+          "peak_reserved": 10815012864,
+          "reserved": 10815012864,
+          "stage": "denoise_exit",
+          "elapsed_ns": 47536693640
+        }
+      ],
+      "laneexit": 0,
+      "http": {
+        "code": 200,
+        "seconds": 62.428698,
+        "bytes": 2028080
+      },
+      "output_sha256": "af019d6036ce39cb87795492ee3bff7fd471c9a45ce4da62c3efaeb96079c9d3",
+      "apiexit": 137
+    }
+  },
+  "containers_released": true,
+  "runtime_image_sha256": "137f646fb163da421d90b206d7927faf27a9abe16ffb7791605e7efac7816f1a",
+  "public_checkpoint": "MiniMaxAI/MiniMax-H3"
+}

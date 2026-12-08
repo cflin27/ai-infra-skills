@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "base": "b7bbfbdb4f2b3c070d9632043ea6cd2b1c601270",
+    "head": "0def64ef7ee5b6eb4d593ae16f1345365bbb0a5b",
+    "head_tree": "efda717e7af980575fd50b013656da922c9f308e"
+  },
+  "protocol": "Same-source component A/B. The control restores the prior whole-video-VAE component scope; the candidate delegates to encoder staging. One Ascend 950DT and a synthetic 33-frame 448x256 video. Six measured calls per arm after warmup.",
+  "source_sha256": {
+    "vae.py": "9840cc843beca106305f8b7257b4161b9c69dce6bea2cc210f0849f717e10a85",
+    "pipeline_minimax_h3.py": "a35739e2ea05a2ecef6cca7f514dda0625dc1c9795fe7f0dbfa4a8caa5a17426"
+  },
+  "samples": [
+    {
+      "rank": 0,
+      "candidate": false,
+      "index": 0,
+      "elapsed_ms": 1272.4492601118982,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 13353879040,
+      "peak_reserved": 13390315520,
+      "encoder_load": 1,
+      "decoder_load": 1
+    },
+    {
+      "rank": 0,
+      "candidate": true,
+      "index": 1,
+      "elapsed_ms": 634.8930599633604,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 3659745280,
+      "peak_reserved": 3695181824,
+      "encoder_load": 1,
+      "decoder_load": 0
+    },
+    {
+      "rank": 0,
+      "candidate": true,
+      "index": 2,
+      "elapsed_ms": 603.496580151841,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 3659745280,
+      "peak_reserved": 3695181824,
+      "encoder_load": 1,
+      "decoder_load": 0
+    },
+    {
+      "rank": 0,
+      "candidate": false,
+      "index": 3,
+      "elapsed_ms": 1202.6729099452496,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 13353879040,
+      "peak_reserved": 13390315520,
+      "encoder_load": 1,
+      "decoder_load": 1
+    },
+    {
+      "rank": 0,
+      "candidate": false,
+      "index": 4,
+      "elapsed_ms": 1294.3635501433164,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 13353879040,
+      "peak_reserved": 13390315520,
+      "encoder_load": 1,
+      "decoder_load": 1
+    },
+    {
+      "rank": 0,
+      "candidate": true,
+      "index": 5,
+      "elapsed_ms": 617.7489799447358,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 3659745280,
+      "peak_reserved": 3695181824,
+      "encoder_load": 1,
+      "decoder_load": 0
+    },
+    {
+      "rank": 0,
+      "candidate": true,
+      "index": 6,
+      "elapsed_ms": 612.052199896425,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 3659745280,
+      "peak_reserved": 3695181824,
+      "encoder_load": 1,
+      "decoder_load": 0
+    },
+    {
+      "rank": 0,
+      "candidate": false,
+      "index": 7,
+      "elapsed_ms": 1283.2723599858582,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 13353879040,
+      "peak_reserved": 13390315520,
+      "encoder_load": 1,
+      "decoder_load": 1
+    },
+    {
+      "rank": 0,
+      "candidate": false,
+      "index": 8,
+      "elapsed_ms": 1185.8056501951069,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 13353879040,
+      "peak_reserved": 13390315520,
+      "encoder_load": 1,
+      "decoder_load": 1
+    },
+    {
+      "rank": 0,
+      "candidate": true,
+      "index": 9,
+      "elapsed_ms": 613.003000151366,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 3659745280,
+      "peak_reserved": 3695181824,
+      "encoder_load": 1,
+      "decoder_load": 0
+    },
+    {
+      "rank": 0,
+      "candidate": true,
+      "index": 10,
+      "elapsed_ms": 629.8803000245243,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 3659745280,
+      "peak_reserved": 3695181824,
+      "encoder_load": 1,
+      "decoder_load": 0
+    },
+    {
+      "rank": 0,
+      "candidate": false,
+      "index": 11,
+      "elapsed_ms": 1321.9177999999374,
+      "shape": [
+        784,
+        96
+      ],
+      "rows_sha256": "6c7779f2e78faad61fdb375013c7b6b521c81069f9d4a645f04563a831166df5",
+      "max_abs": 0.0,
+      "bit_equal": true,
+      "peak_allocated": 13353879040,
+      "peak_reserved": 13390315520,
+      "encoder_load": 1,
+      "decoder_load": 1
+    }
+  ],
+  "runtime_image_sha256": "137f646fb163da421d90b206d7927faf27a9abe16ffb7791605e7efac7816f1a",
+  "public_checkpoint": "MiniMaxAI/MiniMax-H3"
+}
