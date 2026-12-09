@@ -120,6 +120,7 @@ datasets.
   measurement hooks as part of the guard, peak scope as part of the claim, and
   warmup-versus-formal output checks.
 - [public-entry-point-parity.md](public-entry-point-parity.md): default routing, actual execution across entry points, repository learning surfaces, and post-merge review.
+- [config-list-pr-validation.md](config-list-pr-validation.md): lightweight PRs, changed-file validation coverage, published candidate identity, and merge-parent checks.
 - [templates/lesson.md](templates/lesson.md): lesson entry template.
 
 ## Promotion Rule

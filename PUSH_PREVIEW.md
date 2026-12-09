@@ -1,5 +1,9 @@
 # Push Preview: AI Infra Skills
 
+## Configuration-list PR validation
+
+Add a concise lesson from [om-data #258](https://gitee.com/opensourceway/om-data/pulls/258) covering lightweight publication, actual CI path coverage, and file identity at publication and merge.
+
 ## PR workflow improvement checkpoint
 
 PR URL intake includes one workflow review at the completed delivery milestone.
