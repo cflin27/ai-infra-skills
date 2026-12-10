@@ -23,6 +23,12 @@ review-ready evidence bundles. Adds a lesson on public entry point parity from
 [Cache-DiT #1474](https://github.com/vipshop/cache-dit/pull/1474)
 and [#1475](https://github.com/vipshop/cache-dit/pull/1475).
 
+## Cache-DiT #1494 Local CI Gate
+
+Adds a pre-push local-CI gate to Open PR Maintenance and a public lesson on
+reproducing PR-triggered workflows on the final candidate SHA. The YAPF fix on
+[#1494](https://github.com/vipshop/cache-dit/pull/1494) passed local pre-commit,
+CPU tests, strict MkDocs, wheel build, and all four remote checks.
 
 ## MiniMax-H3 Audio Preparation Comparison Update
 

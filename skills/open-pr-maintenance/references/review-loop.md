@@ -31,6 +31,10 @@
 
 - Run the narrowest meaningful tests first.
 - Add broader tests when the change touches shared behavior.
+- Before pushing a final candidate, inspect all PR-triggered workflows in the
+  target branch and run local equivalents for hooks, tests, build, and docs
+  where practical. Rerun affected checks after formatter changes, record the
+  tested SHA, then verify remote checks for the same SHA.
 - Record commands, exit status, and important output.
 - Keep private logs out of public artifacts.
 

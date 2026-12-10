@@ -29,7 +29,11 @@ in `materials/prs/<topic>/README.md`.
    question-only.
 3. Audit the current branch against the latest public base before changing it.
 4. Make the smallest public-safe change that answers the review.
-5. Run relevant tests or explain why they were not run.
+5. Run relevant tests or explain why they were not run. Before pushing the
+   final candidate, inspect the target branch's PR-triggered CI workflows and
+   run equivalent local checks where practical. Record the tested SHA,
+   environment, commands, and results. Rerun affected checks after formatter
+   changes, then verify remote checks for the same SHA.
 6. Complete any required independent review on the current head. Update the
    evidence and prepare a concise reply or PR description as needed. Publish
    those updates when authorized. Treat readiness for merge as the default
