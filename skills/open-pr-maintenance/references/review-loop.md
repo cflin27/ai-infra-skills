@@ -35,6 +35,15 @@
   target branch and run local equivalents for hooks, tests, build, and docs
   where practical. Rerun affected checks after formatter changes, record the
   tested SHA, then verify remote checks for the same SHA.
+- For changes affecting inference execution or rendered output, include paired
+  output from the same input and a representative pretrained checkpoint in the
+  first review. Label tiny or random-weight runs as smoke evidence. Provide
+  decoded comparisons and clickable originals for displayed media. For timing,
+  label the measured interval, show each observed direction including
+  regressions, and keep full CLI latency separate from the inference interval.
+  Tie the claim to the tested SHA and sample scope. When requesting independent
+  review of the PR description, record the reviewed body revision separately
+  from the repository diff. [Cache-DiT #1499](https://github.com/vipshop/cache-dit/pull/1499)
 - Record commands, exit status, and important output.
 - Keep private logs out of public artifacts.
 
