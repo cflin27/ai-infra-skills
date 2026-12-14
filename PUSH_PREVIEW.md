@@ -1,5 +1,10 @@
 # Push Preview: AI Infra Skills
 
+## Illustrated Ascend RFCs
+
+Archive [17 design documents](materials/prs/ascend-inference-rfcs/) with 43 figures,
+upstream revisions, selected measurements and a SHA-256 manifest.
+
 ## Configuration-list PR validation
 
 Add a concise lesson from [om-data #258](https://gitee.com/opensourceway/om-data/pulls/258) covering lightweight publication, actual CI path coverage, and file identity at publication and merge.

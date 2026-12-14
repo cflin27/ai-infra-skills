@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-14",
+  "documents": {
+    "1081": {
+      "path": "mindie-sd/1081.md",
+      "title": "MindIE-SD 双语网站构建校验与 Read the Docs 自动发布",
+      "pr": "https://gitcode.com/Ascend/MindIE-SD/pull/1081",
+      "head": "c1c0d58980332cd3902a4e446062f83617bd325b"
+    },
+    "1474": {
+      "path": "cache-dit/1474.md",
+      "title": "单卡昇腾上的 Ray 离线推理与 HTTP 服务",
+      "pr": "https://github.com/vipshop/cache-dit/pull/1474",
+      "head": "de43032d2f31338ecb866f99d1466e32264acddd"
+    },
+    "1475": {
+      "path": "cache-dit/1475.md",
+      "title": "MindIE-SD 动态 INT8 量化与选层",
+      "pr": "https://github.com/vipshop/cache-dit/pull/1475",
+      "head": "a3a32305da60e36bf84d6d09b3130ffea00f2e56"
+    },
+    "1494": {
+      "path": "cache-dit/1494.md",
+      "title": "单卡 Ray 服务的 W8A8 在线量化",
+      "pr": "https://github.com/vipshop/cache-dit/pull/1494",
+      "head": "6b8b5586c4c85ee1a4cfd90bd8ca894146ac30e7"
+    },
+    "1499": {
+      "path": "cache-dit/1499.md",
+      "title": "昇腾单机多卡生成的本地进程启动器",
+      "pr": "https://github.com/vipshop/cache-dit/pull/1499",
+      "head": "626767159ffebc6444b6164180b5e8456dd1c6e3"
+    },
+    "1502": {
+      "path": "cache-dit/1502.md",
+      "title": "ComfyUI 单卡昇腾 Ray 工作流",
+      "pr": "https://github.com/vipshop/cache-dit/pull/1502",
+      "head": "c80e57cc38de221bd17a99e25c45cdb9f41ce505"
+    },
+    "1503": {
+      "path": "cache-dit/1503.md",
+      "title": "MindIE-SD W8A8 的逐层输出误差诊断",
+      "pr": "https://github.com/vipshop/cache-dit/pull/1503",
+      "head": "645d74d85426bbebc6099130eb81bdbe5c7ddceb"
+    },
+    "1504": {
+      "path": "cache-dit/1504.md",
+      "title": "Qwen-Image 2.1 单卡昇腾生成与参考图编辑指南设计",
+      "pr": "https://github.com/vipshop/cache-dit/pull/1504",
+      "head": "f6c08ddf68ad09e48bc82009e2e800e8c52f3350"
+    },
+    "10167": {
+      "path": "vllm-omni/10167（待合入）.md",
+      "title": "MiniMax-H3 视频编码的跨时间片分块负载均衡（待合入）",
+      "pr": "https://github.com/vllm-project/vllm-omni/pull/10167",
+      "head": "a948f377848b14ab10e904be0be30cf5a1c8da60"
+    },
+    "11003": {
+      "path": "vllm-omni/11003（待合入）.md",
+      "title": "MiniMax-H3 参考视频按进程流式上传空间分块（待合入）",
+      "pr": "https://github.com/vllm-project/vllm-omni/pull/11003",
+      "head": "417aaee92a8a9855c5d6f174bf4d5afa7a2596b2"
+    },
+    "11004": {
+      "path": "vllm-omni/11004（待合入）.md",
+      "title": "MiniMax-H3 音频 VAE 的安全分组与按需加载（待合入）",
+      "pr": "https://github.com/vllm-project/vllm-omni/pull/11004",
+      "head": "623526666bead57bb7a7c9737dde228d26161a20"
+    },
+    "11005": {
+      "path": "vllm-omni/11005（待合入）.md",
+      "title": "MiniMax-H3 参考音频预处理与视觉编码并行（待合入）",
+      "pr": "https://github.com/vllm-project/vllm-omni/pull/11005",
+      "head": "cb8d15f79e89f00513d34ebc7da4cd56381857cb"
+    },
+    "11205": {
+      "path": "vllm-omni/11205（待合入）.md",
+      "title": "MiniMax-H3 视频下采样的零宽空间填充消除（待合入）",
+      "pr": "https://github.com/vllm-project/vllm-omni/pull/11205",
+      "head": "3dc867b576017ea9c094f4ffa4515fcdc7577c76"
+    },
+    "9280": {
+      "path": "vllm-omni/9280（待合入）.md",
+      "title": "MiniMax-H3 视频解码的几何感知时间窗调度（待合入）",
+      "pr": "https://github.com/vllm-project/vllm-omni/pull/9280",
+      "head": "701d0c87a42dcf9983bca99cd25e2dd611e680f8"
+    },
+    "9467": {
+      "path": "vllm-omni/9467（待合入）.md",
+      "title": "MiniMax-H3 单帧因果 Conv3D 的时间核裁剪（待合入）",
+      "pr": "https://github.com/vllm-project/vllm-omni/pull/9467",
+      "head": "3626afdb7638d1a8a9e85da8d0b0c3506ce29d50"
+    },
+    "9468": {
+      "path": "vllm-omni/9468（待合入）.md",
+      "title": "MiniMax-H3 参考编码的 GroupNorm 与 SiLU 融合（待合入）",
+      "pr": "https://github.com/vllm-project/vllm-omni/pull/9468",
+      "head": "4d39aa48d1f638b637ce439245d2501b15bb6b4e"
+    },
+    "9494": {
+      "path": "vllm-omni/9494（待合入）.md",
+      "title": "MiniMax-H3 参考媒体编码的视觉 VAE 分阶段驻留（待合入）",
+      "pr": "https://github.com/vllm-project/vllm-omni/pull/9494",
+      "head": "62a570c1f6d1377c7164985104cab1f328362f4c"
+    }
+  },
+  "sha256": {
+    "README.md": "7458bd284c6164a73c148aa02828026335bdb2cf04e383f4d8adf0010398df9f",
+    "assets/10167-balance.png": "593c3ca19bf4328d99805d5d64b51efa484507850770ded60b91b00632572f2e",
+    "assets/10167-grid.png": "b1fe088057da4f09ac0fc88e942199f74aad2cb3babd92cbc115a15cc027859d",
+    "assets/1081-nav.png": "ce9574e505fefd9433b1bb7c0e090f38866e3d67ad276c7c4e94502174ad01e5",
+    "assets/1081-queue.png": "13eb75618ee6fc26b14f78a106c3bc471d28da7baec36b7c08cd12f1a6a298f4",
+    "assets/1081-sequence.png": "69bf6dd531d4a5f8b45ee79b7ef762294ebabf5e5b49a9c5675d6d1d1f9aeb5f",
+    "assets/11003-frames.jpg": "6419b6ff77244a3abb40fd7ab40eecb6381e2c69c401238d928c6f4b4bd1ee16",
+    "assets/11003-memory.png": "898a8c080c384d17b9c36685a8ec672682904361949775a37e1148a4530aef32",
+    "assets/11003-tiles.png": "c131d19bb5a8d44264797b466b3326957cd93315e51c3011931e7755eb92058e",
+    "assets/11004-alias.png": "0bf53b480a6a53ec94f83964b43ecfb295befd3f6eefdb4ee5cfc6f08cf7da16",
+    "assets/11004-frames.jpg": "4e7f9e8f868fe796ad40570a63cd6f5029915ff57236ccab8a6c84434175461a",
+    "assets/11004-pcm.png": "dc0650122cbe5e2689ecc88e23419b2fbdc8f65227191913d0da8bfcd628757c",
+    "assets/11005-ci.png": "67f7b329f6bae52de14aa288391e9fcd5b4420e34b9d9b1b6993d24a1072f3c9",
+    "assets/11005-overlap.png": "8a31a0eca5bfeb91009ce2451cad554223b6c9959e0bc712f2c22bb65601ccff",
+    "assets/11005-sequence.png": "03b8ed92d2e153ff7a5ccb7fd8e550dbd00c331ee064751ce74e2ddabb0fff3e",
+    "assets/11205-pad.png": "6efa1a39c24ab3f158734003afe914a0a39d314a4174371be5b7a8b84c76e9b7",
+    "assets/11205-speed.png": "700aca4af501159ab9a5477cecda55d088816e62b92f33d211730592702f47f0",
+    "assets/1474-route.png": "e1a8167f563a700021b55231654550c5ff4b7871dfda6d30bc143c5b35be0e64",
+    "assets/1474-sequence.png": "45ffca3b84086eef9566a71cfc63717b5f3ca8e9db634084bb978e9911d2840b",
+    "assets/1474.jpg": "ee24d44883b3090500b5651a5b7068e1962aa5ec81d0e5a125da160f75f7d55f",
+    "assets/1475-bars.png": "3c7f453aed41314b8cfc2ab04fd5d29de4564763f612bd59b10d3e18c1604351",
+    "assets/1475.jpg": "e6b410f0e30e033e39b4813e4c54b97f4ca453f0bdcf6f46dd0eb1248260639f",
+    "assets/1494-life.png": "fe637e3991087c9963a619f7197273f3553bb064e2876e9a3bc242189578549e",
+    "assets/1494-sequence.png": "3413a867e89cd3706d4a2073f86ff8a0f2e1dc5fff78a47474c7f2f0f349371e",
+    "assets/1494.jpg": "e429721c3a901d8befdc4ae87430c2bbb7e7badde3d1a29fb6625022e46d682d",
+    "assets/1499-time.png": "203c947caa51bdf4fd935f28caf8a7df7b587354fae91c46cb3bc009f4833c0a",
+    "assets/1499.jpg": "a4b9971aafc3592633e9fc5efb32b5e0636b0c2d21d32437eff4f1d4e8ea9af1",
+    "assets/1502-node.png": "15ae1288200993fc3425283f9b62fa9aead69e0e900d80b3b750568a1afa0b44",
+    "assets/1502.jpg": "a4f28b8af62da2e9933246c09516289ac65d2044ca45e404d7c84f8cddbc01e2",
+    "assets/1503-bars.png": "1fbbbadc4d1765c840542cd66fc797e13972954297c46e88c042290bd965a3b1",
+    "assets/1503.jpg": "302a5f55bdbfd58b41c90b2eb55eff0054a42d515e340cb21df9cc384ea0d1fd",
+    "assets/1504-poster.jpg": "70e9e481cf4540113ce1aefd5706ea58472bfbdb565083ea2318ba330438edf6",
+    "assets/1504.jpg": "eecef13c93a5b962bbbc02b934e70f9091d6d3d14b5f6f606a6c53faddd25ab2",
+    "assets/9280-ci.png": "89ab42dee6f3a651392d30e7be547c5f7cb2208a2372ae5ca16242c62e017c7c",
+    "assets/9280-window.png": "35122c675b5b80117228d9c602c676242a10420c1b235693528ad5a260720873",
+    "assets/9467-conv.png": "c252fa5ff10c6b81b7a711209c52bced6b66dd34ca946e0149e67bb88be6a127",
+    "assets/9467-frames.jpg": "898d98ff5393e1ce4c2012d2973eedd51f0af1f4b4fda89b70a50f686ac77ad5",
+    "assets/9467-runs.png": "f8abeae2e4f931778a2013c461f0194778e3fb430939f6b709952be4a5eb5655",
+    "assets/9468-frames.jpg": "0bf42b597e35a6f7b1501139d14ad4e5254c5b9a026f48a3d4cd13c22004ca0d",
+    "assets/9468-layout.png": "e1dd305bdb8b8aab5db64e7691ccaaa6800b58272ee4d036fa7046778569aa67",
+    "assets/9468-runs.png": "808b428f094987333999f1d93666bcd89a2171b1faf011d467070e2c248f8001",
+    "assets/9494-frames.jpg": "dc8e2b9a643389842076cce7c02ec64bf7f32cf3d59bc77461ee3be45c1904f5",
+    "assets/9494-memory.png": "d7f879360617d83de505cf057df112297ca9deab2dcbd4dcbce93a17d50fb808",
+    "assets/9494-scope.png": "8d43a2c5d1877c6e86b842473f7e1f30a2c38486604fb056ffb4d4b87326b212",
+    "assets/sources.json": "9aa8049d92c4fcb358f3c6742c4ce801a315f72d036fa09f370e41f01947ada5",
+    "cache-dit/1474.md": "b7a1856b4b93096c741345be4560a4f1a8d5a2894d359f4c005e96ef6d415732",
+    "cache-dit/1475.md": "601c613577e2906f2937683478f6a95ce3b06d8ef138bd7a1451f869f56b40ba",
+    "cache-dit/1494.md": "c8b12ce7ae7933ffd5b89adc327e62c162347ff34f2099511beab55aa87805e7",
+    "cache-dit/1499.md": "a8b477ce51d524aa7decb954368e720ff07f4c58f983806ec8500e578a59ba2c",
+    "cache-dit/1502.md": "40bb7e2d09f1598826464e49a55267b2d18aa5b6a7be85f2ad9fd3525c1f4617",
+    "cache-dit/1503.md": "2ffe13d298ae4c8f0bb323771ad5fd1cef84bf128783e2f4bdf3863734c06643",
+    "cache-dit/1504.md": "f50cdb1628bc8dbc9ee167acc859311d36ec1cd101235d4ab3b5d0ddff8fb142",
+    "mindie-sd/1081.md": "2eb51301b933c182a857d7c999823c3c3a02075039ddad927c9838bd2a098152",
+    "vllm-omni/10167（待合入）.md": "f34e73f72c9ce896858528e2e0b9df6eea3e2575cbeda72ded04ff9c5cc92292",
+    "vllm-omni/11003（待合入）.md": "b8445d7a9665617ea56c3b7e689f5c9878d6648eb25abb6f26e8cb9fcc33e4f2",
+    "vllm-omni/11004（待合入）.md": "abbf41d87aacaa773c1956a4b76acf3eb6cde90e31f6d2db58eab7146da012e7",
+    "vllm-omni/11005（待合入）.md": "47fd77371ea4b518e3c17b7c5cfdc69e4e89bb178129450f0bd555441b5d4f8c",
+    "vllm-omni/11205（待合入）.md": "9963eb8861fd570dfa33f80b56b7d70ef4b552e399687ba71d754f3672728cff",
+    "vllm-omni/9280（待合入）.md": "408c9c711e309508f28fd3eddb730dd6816eacd0259809b1efd4ae8308224706",
+    "vllm-omni/9467（待合入）.md": "33d0e6940c49d485e0c4fb86e152c4050d1b56b80f28855f2f47a5f9bd00a518",
+    "vllm-omni/9468（待合入）.md": "d33e367132a9a862536528902eb61499e35342fc6d57b6785b558b56d00af665",
+    "vllm-omni/9494（待合入）.md": "0583b9ff5c0c0ec5c0e4823d8fe6488746043382c50f5246705951417406582f"
+  }
+}
