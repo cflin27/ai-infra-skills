@@ -766,5 +766,248 @@
       "wall_s": 1.0828506500693038,
       "png_sha256": "7d6e5ddb2ed60e53581c7e30a11cb783c4f8ff8921ff6c55b4227e2f3e700dd5"
     }
-  ]
+  ],
+  "1530": {
+    "source": "https://github.com/cflin27/cache-dit/tree/a2f06d5d2d5380da8f2c48896507436b83740117",
+    "head": "cc3a4811d94092d457f6f459ad4d2e4471340dfe",
+    "dbcache": {
+      "Fn_compute_blocks": 8,
+      "Bn_compute_blocks": 0,
+      "max_warmup_steps": 8,
+      "residual_diff_threshold": 0.08,
+      "max_cached_steps_no_hits": 0,
+      "max_cached_steps_with_hits": -1
+    },
+    "cases": {
+      "storybook": {
+        "name": "storybook",
+        "width": 512,
+        "height": 512,
+        "mask_shape": "ellipse",
+        "baseline_vs_no_control": {
+          "rgb_identical": false,
+          "psnr_db": 16.514375949024597,
+          "ssim": 0.3816727154506363,
+          "mean_absolute_error_inside_mask": 24.19800325203252,
+          "mean_absolute_error_outside_mask": 23.175522616417094
+        },
+        "baseline_vs_no_hits": {
+          "rgb_identical": true,
+          "psnr_db": null,
+          "ssim": 1.0,
+          "mean_absolute_error_inside_mask": 0.0,
+          "mean_absolute_error_outside_mask": 0.0
+        },
+        "baseline_vs_hits": {
+          "rgb_identical": false,
+          "psnr_db": 37.71238038660656,
+          "ssim": 0.9871924210645241,
+          "mean_absolute_error_inside_mask": 1.6798829268292683,
+          "mean_absolute_error_outside_mask": 0.6743814428101321
+        },
+        "cached_steps": [
+          12,
+          16,
+          19,
+          21,
+          23,
+          25,
+          26,
+          28,
+          30,
+          31,
+          33,
+          34,
+          36,
+          38,
+          40
+        ],
+        "cfg_cached_steps": [
+          12,
+          16,
+          19,
+          21,
+          23,
+          25,
+          26,
+          28,
+          30,
+          31,
+          33,
+          34,
+          36,
+          38,
+          40
+        ],
+        "control_scale": 1.0,
+        "control_scale_ablation": 0.0,
+        "seed": 1729,
+        "denoising_steps": 50,
+        "true_cfg_scale": 4.0
+      },
+      "lake": {
+        "name": "lake",
+        "width": 1024,
+        "height": 640,
+        "mask_shape": "box",
+        "baseline_vs_no_control": {
+          "rgb_identical": false,
+          "psnr_db": 11.241630117661,
+          "ssim": 0.48723794209643634,
+          "mean_absolute_error_inside_mask": 105.31175405848747,
+          "mean_absolute_error_outside_mask": 43.65594174225531
+        },
+        "baseline_vs_no_hits": {
+          "rgb_identical": true,
+          "psnr_db": null,
+          "ssim": 1.0,
+          "mean_absolute_error_inside_mask": 0.0,
+          "mean_absolute_error_outside_mask": 0.0
+        },
+        "baseline_vs_hits": {
+          "rgb_identical": false,
+          "psnr_db": 36.84279530913655,
+          "ssim": 0.9806457449660922,
+          "mean_absolute_error_inside_mask": 3.4615985067028676,
+          "mean_absolute_error_outside_mask": 1.5971323821180468
+        },
+        "cached_steps": [
+          9,
+          11,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          24,
+          26,
+          27,
+          30,
+          31,
+          33,
+          34,
+          36,
+          37,
+          39,
+          41
+        ],
+        "cfg_cached_steps": [
+          9,
+          11,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          24,
+          26,
+          27,
+          30,
+          31,
+          33,
+          34,
+          36,
+          38,
+          40
+        ],
+        "control_scale": 1.0,
+        "control_scale_ablation": 0.0,
+        "seed": 1729,
+        "denoising_steps": 50,
+        "true_cfg_scale": 4.0
+      },
+      "poster": {
+        "name": "poster",
+        "width": 768,
+        "height": 1024,
+        "mask_shape": "polygon",
+        "baseline_vs_no_control": {
+          "rgb_identical": false,
+          "psnr_db": 8.819806882695403,
+          "ssim": 0.2854411673456017,
+          "mean_absolute_error_inside_mask": 86.32818361070834,
+          "mean_absolute_error_outside_mask": 65.50073182883816
+        },
+        "baseline_vs_no_hits": {
+          "rgb_identical": true,
+          "psnr_db": null,
+          "ssim": 1.0,
+          "mean_absolute_error_inside_mask": 0.0,
+          "mean_absolute_error_outside_mask": 0.0
+        },
+        "baseline_vs_hits": {
+          "rgb_identical": false,
+          "psnr_db": 30.524133737380765,
+          "ssim": 0.9781303988539772,
+          "mean_absolute_error_inside_mask": 8.397846013028285,
+          "mean_absolute_error_outside_mask": 1.0289852208683428
+        },
+        "cached_steps": [
+          10,
+          14,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          28,
+          30,
+          32,
+          33,
+          35,
+          36,
+          38,
+          40,
+          42
+        ],
+        "cfg_cached_steps": [
+          10,
+          14,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          28,
+          30,
+          32,
+          33,
+          35,
+          36,
+          38,
+          40,
+          42
+        ],
+        "control_scale": 1.0,
+        "control_scale_ablation": 0.0,
+        "seed": 1729,
+        "denoising_steps": 50,
+        "true_cfg_scale": 4.0
+      }
+    },
+    "sha256": {
+      "lake-hits.png": "efc7123ac075c1919a36b28d862463a3a4ed399b41f6261e667170c3516a99b3",
+      "lake-input.png": "cd876fe10403fd279dc82db171092e0d72dc1889b3cc7023fdfd5819ebc7fcb1",
+      "lake-mask.png": "16290cb5ae01dfdfbc68bb1c7855fadbac76e04bd61fa60f9e860c57af5c0017",
+      "lake-nocontrol.png": "d61851611be279d8af628a0e6053d8a485e464bab84d381d1f5eea9ee7cef907",
+      "lake-nohits.png": "997a6d91f8c1b858d91b62ee9d19120e0129cf022ec32e78054550f6304cac15",
+      "lake-stock.png": "997a6d91f8c1b858d91b62ee9d19120e0129cf022ec32e78054550f6304cac15",
+      "poster-hits.png": "e1350644b190ed74bd34cab8291081c6a075ca1149e6cc7e86bb2929b85c6403",
+      "poster-input.png": "3a231136f21659c63b4204af9bfa777557b94b009a4832ed20932999db629617",
+      "poster-mask.png": "b2dc2aaeed0fcceac2e0f9e73f341e2fb4dedaaeb019bd152676f91ebc1298c0",
+      "poster-nocontrol.png": "5baf3a5cad715254091bda4b96162da35cd5f7153506d3cd9a4d714bdd4d61e8",
+      "poster-nohits.png": "522fa7ca4df1202f4300d245f7ae8440d3f15f025800c90061585cee24758838",
+      "poster-stock.png": "522fa7ca4df1202f4300d245f7ae8440d3f15f025800c90061585cee24758838",
+      "storybook-hits.png": "6d2f216e09582be3d06a0b89b2b50259faa33bd765d94ec054ecfa5a3e1e9bed",
+      "storybook-input.png": "7e47dad3a5f61a7c378a0b286504b8da8bcdff3f600e5a4fc1bcefcd59ca0d67",
+      "storybook-mask.png": "f731223855ac5c67bb348a5d43ef76112039169c9eb156952a883ab44c6b9ba4",
+      "storybook-nocontrol.png": "eb0d82122ec37d270e0f1d644adfadef8441419c6e899ac1e7de2346ce599053",
+      "storybook-nohits.png": "6dd8ee78613e4d99983a819ebc8a2a6629fa7566620f9c076565c61adf06ca44",
+      "storybook-stock.png": "6dd8ee78613e4d99983a819ebc8a2a6629fa7566620f9c076565c61adf06ca44"
+    }
+  }
 }

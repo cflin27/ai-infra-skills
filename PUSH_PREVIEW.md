@@ -6,8 +6,9 @@ Exercise a forward after teardown and after re-enable. Compare the target base a
 
 ## Illustrated Ascend RFCs
 
-Archive [17 design documents](materials/prs/ascend-inference-rfcs/) with 43 figures,
+Archive [18 design documents](materials/prs/ascend-inference-rfcs/) with 46 figures,
 upstream revisions, selected measurements and a SHA-256 manifest.
+The [ControlNet RFC](materials/prs/ascend-inference-rfcs/cache-dit/1530.md) uses paired inpainting outputs to separate adapter correctness from cache reuse error.
 
 ## Configuration-list PR validation
 

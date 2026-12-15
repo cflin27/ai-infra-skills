@@ -13,7 +13,7 @@ materials/prs/<repo-or-pr-id>/
 ## Current Public Archives
 
 - [Ascend inference and engineering RFCs](ascend-inference-rfcs/),
-  17 illustrated designs in Chinese for Cache-DiT, vLLM-Omni and MindIE-SD.
+  18 illustrated designs in Chinese for Cache-DiT, vLLM-Omni and MindIE-SD.
 - [vllm-omni-h3-ascend-prs-20261112](vllm-omni-h3-ascend-prs-20261112/):
   public-safe archive for six cflin27 MiniMax-H3 Ascend PRs in
   `vllm-project/vllm-omni`.

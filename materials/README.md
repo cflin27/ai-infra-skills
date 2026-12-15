@@ -14,7 +14,7 @@ Markdown summaries with public links and reproducible public inputs.
 ## Current Archives
 
 - [Ascend inference and engineering RFCs](prs/ascend-inference-rfcs/),
-  17 illustrated designs in Chinese for Cache-DiT, vLLM-Omni and MindIE-SD.
+  18 illustrated designs in Chinese for Cache-DiT, vLLM-Omni and MindIE-SD.
 - [prs/vllm-omni-h3-ascend-prs-20261112](prs/vllm-omni-h3-ascend-prs-20261112/):
   six public cflin27 MiniMax-H3 Ascend PRs for `vllm-project/vllm-omni`.
 - [prs/vllm-omni-9468-h3-gn-silu](prs/vllm-omni-9468-h3-gn-silu/):

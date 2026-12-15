@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "documents": {
     "1081": {
       "path": "mindie-sd/1081.md",
@@ -102,10 +102,16 @@
       "title": "MiniMax-H3 参考媒体编码的视觉 VAE 分阶段驻留（待合入）",
       "pr": "https://github.com/vllm-project/vllm-omni/pull/9494",
       "head": "62a570c1f6d1377c7164985104cab1f328362f4c"
+    },
+    "1530": {
+      "path": "cache-dit/1530.md",
+      "title": "Qwen-Image 局部重绘的 ControlNet 缓存兼容性修复",
+      "pr": "https://github.com/vipshop/cache-dit/pull/1530",
+      "head": "cc3a4811d94092d457f6f459ad4d2e4471340dfe"
     }
   },
   "sha256": {
-    "README.md": "7458bd284c6164a73c148aa02828026335bdb2cf04e383f4d8adf0010398df9f",
+    "README.md": "6795444d6c4e7822c983c4fde4cbe90aa7840ebc223252db48ef98098c237b14",
     "assets/10167-balance.png": "593c3ca19bf4328d99805d5d64b51efa484507850770ded60b91b00632572f2e",
     "assets/10167-grid.png": "b1fe088057da4f09ac0fc88e942199f74aad2cb3babd92cbc115a15cc027859d",
     "assets/1081-nav.png": "ce9574e505fefd9433b1bb7c0e090f38866e3d67ad276c7c4e94502174ad01e5",
@@ -149,7 +155,7 @@
     "assets/9494-frames.jpg": "dc8e2b9a643389842076cce7c02ec64bf7f32cf3d59bc77461ee3be45c1904f5",
     "assets/9494-memory.png": "d7f879360617d83de505cf057df112297ca9deab2dcbd4dcbce93a17d50fb808",
     "assets/9494-scope.png": "8d43a2c5d1877c6e86b842473f7e1f30a2c38486604fb056ffb4d4b87326b212",
-    "assets/sources.json": "9aa8049d92c4fcb358f3c6742c4ce801a315f72d036fa09f370e41f01947ada5",
+    "assets/sources.json": "4cd5957b5546599d72fc88112a72a53b567b1e10bab10d225def5a52d77a46b3",
     "cache-dit/1474.md": "b7a1856b4b93096c741345be4560a4f1a8d5a2894d359f4c005e96ef6d415732",
     "cache-dit/1475.md": "601c613577e2906f2937683478f6a95ce3b06d8ef138bd7a1451f869f56b40ba",
     "cache-dit/1494.md": "c8b12ce7ae7933ffd5b89adc327e62c162347ff34f2099511beab55aa87805e7",
@@ -166,6 +172,10 @@
     "vllm-omni/9280（待合入）.md": "408c9c711e309508f28fd3eddb730dd6816eacd0259809b1efd4ae8308224706",
     "vllm-omni/9467（待合入）.md": "33d0e6940c49d485e0c4fb86e152c4050d1b56b80f28855f2f47a5f9bd00a518",
     "vllm-omni/9468（待合入）.md": "d33e367132a9a862536528902eb61499e35342fc6d57b6785b558b56d00af665",
-    "vllm-omni/9494（待合入）.md": "0583b9ff5c0c0ec5c0e4823d8fe6488746043382c50f5246705951417406582f"
+    "vllm-omni/9494（待合入）.md": "0583b9ff5c0c0ec5c0e4823d8fe6488746043382c50f5246705951417406582f",
+    "assets/1530-lake.jpg": "05b23d63c2a9f3b3e13293d6e2068113b490476e17504e708002b3a7384fa723",
+    "assets/1530-poster.jpg": "68e73b6d9bd4c8a8fb9734ddd232bef52d605bda65f50f050e37eaa4db0e387e",
+    "assets/1530-route.png": "acf4d97445b71fd5018016451b2a042ec5d21ee72c0818be3d6c36db1d54210d",
+    "cache-dit/1530.md": "ef5f67c7562ebac8d43a23c3485c929cd6a726e70fb9e92d83fc32cbe45fdd14"
   }
 }

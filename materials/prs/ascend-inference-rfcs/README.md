@@ -1,12 +1,13 @@
 # 昇腾推理与工程实践 · RFC 归档
 
-这 17 篇设计文档围绕三个开源项目展开。每篇从一个具体用例出发，配合对照图、时序图或测试数据说明方案的适用条件、实现和风险。附录列出了对应版本的代码与测试入口。
+这 18 篇设计文档围绕三个开源项目展开。每篇从一个具体用例出发，配合对照图、时序图或测试数据说明方案的适用条件、实现和风险。附录列出了对应版本的代码与测试入口。
 
 - 想在昇腾上运行图像生成服务，可以从 [Cache-DiT 单卡 Ray 服务](cache-dit/1474.md) 开始，再看量化和多卡启动。
+- 想知道局部重绘有没有保留原图约束，可以对照[湖面上的红船和岸边的房屋](cache-dit/1530.md)，分别观察控制强度与缓存命中的影响。
 - 排查 MiniMax-H3 参考编码耗时，先区分照片、视频和音频。单帧卷积裁剪只对满足零填充条件的图像路径生效，视频分块和音频预处理有各自的约束。
 - 维护双语站点，可以从 [MindIE-SD 的语言切换反例](mindie-sd/1081.md) 看起，再对照发布时序图检查线上版本。
 
-以下状态截至 2026 年 12 月 14 日。8 篇对应已合入的 PR，9 篇对应待合入的 PR。文中的 Approved、Reviewing 和 Draft 记录代码 PR 的状态。后续进展见各项目的 PR 页面。
+2026 年 12 月 15 日新增 Cache-DiT #1530，其余条目保留 12 月 14 日归档时的状态。9 篇对应已合入的 PR，9 篇对应待合入的 PR。文中的 Approved、Reviewing 和 Draft 记录代码 PR 的状态。后续进展见各项目的 PR 页面。
 
 ## Cache-DiT · 推理服务、量化与应用
 
@@ -19,6 +20,7 @@
 | [#1475](https://github.com/vipshop/cache-dit/pull/1475) | [MindIE-SD 动态 INT8 量化与选层](cache-dit/1475.md) |
 | [#1503](https://github.com/vipshop/cache-dit/pull/1503) | [MindIE-SD W8A8 的逐层输出误差诊断](cache-dit/1503.md) |
 | [#1504](https://github.com/vipshop/cache-dit/pull/1504) | [Qwen-Image 2.1 单卡昇腾生成与参考图编辑指南设计](cache-dit/1504.md) |
+| [#1530](https://github.com/vipshop/cache-dit/pull/1530) | [Qwen-Image 局部重绘的 ControlNet 缓存兼容性修复](cache-dit/1530.md) |
 
 ## vLLM-Omni · MiniMax-H3 编解码优化
 
