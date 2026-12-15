@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="912" viewBox="0 0 1560 912" role="img" aria-labelledby="title desc">
+<title id="title">怎样判断音频编码器可以单独上卡？</title>
+<desc id="desc">代理只选择驻留范围，实际编码仍由音频 VAE 完成。拆分不安全时使用整模暂存器。</desc>
+<rect width="1560" height="912" fill="#FCFBF7"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="42" y="38" width="7" height="64" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="73" y="86" text-anchor="start" font-weight="600" fill="#192E34" font-size="46">音频 VAE 的权重由谁搬运</text>
+<text x="1515" y="82" text-anchor="end" font-weight="600" fill="#006960" font-size="29">类图   /   #11004</text>
+<rect x="45" y="145" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="47" y="147" width="593" height="77" rx="12" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<rect x="47" y="210" width="593" height="15" rx="0" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<text x="70" y="198" text-anchor="start" font-weight="600" fill="#192E34" font-size="34">MiniMaxH3Pipeline</text>
+<text x="71" y="278" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">audio_vae · 当前音频组件</text>
+<text x="71" y="339" text-anchor="start" font-weight="400" fill="#405961" font-size="25">_audio_encoding_component_on_device()</text>
+<path d="M70 300 L617 300" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="918" y="145" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="920" y="147" width="593" height="77" rx="12" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<rect x="920" y="210" width="593" height="15" rx="0" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="943" y="198" text-anchor="start" font-weight="600" fill="#265473" font-size="34">_VAEPartProxy</text>
+<text x="944" y="278" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">_vae · _part</text>
+<text x="944" y="340" text-anchor="start" font-weight="400" fill="#405961" font-size="30">load_to_device() / offload_to_cpu()</text>
+<path d="M943 300 L1490 300" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="45" y="519" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="47" y="521" width="593" height="77" rx="12" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<rect x="47" y="584" width="593" height="15" rx="0" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="70" y="572" text-anchor="start" font-weight="600" fill="#006960" font-size="34">MiniMaxH3AudioVAE</text>
+<text x="71" y="652" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">encoder_component · 编码代理</text>
+<text x="71" y="715" text-anchor="start" font-weight="400" fill="#405961" font-size="31">_load_part_to_device(part)</text>
+<path d="M70 674 L617 674" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="918" y="519" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="920" y="521" width="593" height="77" rx="12" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<rect x="920" y="584" width="593" height="15" rx="0" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<text x="943" y="572" text-anchor="start" font-weight="600" fill="#192E34" font-size="34">PinnedModuleStager</text>
+<text x="944" y="652" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">编码组、解码组或整个模型</text>
+<text x="944" y="715" text-anchor="start" font-weight="400" fill="#405961" font-size="31">load() / offload()</text>
+<path d="M943 674 L1490 674" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<path d="M642 272 L918 272" stroke="#265473" stroke-width="3" fill="none"/>
+<polygon points="902,263 918,272 902,281" fill="#265473"/>
+<text x="780" y="242" text-anchor="middle" font-weight="600" fill="#265473" font-size="27">取编码代理</text>
+<path d="M343 380 L343 516" stroke="#006960" stroke-width="3" fill="none"/>
+<polygon points="334,500 343,516 352,500" fill="#006960"/>
+<rect x="103" y="416" width="480" height="53" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="343" y="452" text-anchor="middle" font-weight="600" fill="#006960" font-size="28">持有音频 VAE</text>
+<path d="M1216 380 V405 H798 V485 H595" stroke="#006B60" fill="none" stroke-width="3" stroke-dasharray="9 8"/>
+<path d="M595 485 L595 516" stroke="#006960" stroke-width="3" fill="none"/>
+<polygon points="586,500 595,516 604,500" fill="#006960"/>
+<text x="1170" y="462" text-anchor="middle" font-weight="600" fill="#006960" font-size="28">通过 _vae 回调</text>
+<path d="M642 646 L918 646" stroke="#265473" stroke-width="3" fill="none"/>
+<polygon points="902,637 918,646 902,655" fill="#265473"/>
+<text x="780" y="616" text-anchor="middle" font-weight="600" fill="#265473" font-size="27">持有并调度</text>
+<path d="M45 797 L1515 797" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="46" y="833" width="15" height="15" rx="4" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="82" y="851" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">代理只回调 VAE，设备管理器根据分组结果搬运编码权重或整个模型。</text>
+</g>
+</svg>

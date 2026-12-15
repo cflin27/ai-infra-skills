@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="759" viewBox="0 0 1560 759" role="img" aria-labelledby="title desc">
+<title id="title">一个进程取块失败，另一边还会进入收集吗？</title>
+<desc id="desc">仅示意可捕获的本地异常。通信本身中断或进程消失不属于这条回退路径。</desc>
+<rect width="1560" height="759" fill="#FCFBF7"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="42" y="38" width="7" height="64" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="73" y="86" text-anchor="start" font-weight="600" fill="#192E34" font-size="46">一张卡取块失败，全组如何回退</text>
+<text x="1515" y="82" text-anchor="end" font-weight="600" fill="#006960" font-size="29">进程协作   /   #11003</text>
+<path d="M256 215 L559 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="407" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">本地取块</text>
+<path d="M574 215 L877 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="725" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">提交状态</text>
+<path d="M892 215 L1195 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="1043" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">全组判断</text>
+<path d="M1210 215 L1513 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="1361" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">后续路径</text>
+<rect x="36" y="232" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="300" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">进程 0</text>
+<rect x="256" y="232" width="303" height="114" rx="10" fill="#FBE9DE" stroke="none" stroke-width="2"/>
+<text x="407.5" y="277" text-anchor="middle" font-weight="600" fill="#933E20" font-size="32">取块抛错</text>
+<text x="407.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">记录 local_error</text>
+<rect x="574" y="232" width="303" height="114" rx="10" fill="#FBE9DE" stroke="none" stroke-width="2"/>
+<text x="725.5" y="277" text-anchor="middle" font-weight="600" fill="#933E20" font-size="32">失败标记 1</text>
+<text x="725.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">仍参加归约</text>
+<rect x="892" y="232" width="303" height="114" rx="10" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="1043.5" y="277" text-anchor="middle" font-weight="600" fill="#265473" font-size="32">收到非零结果</text>
+<text x="1043.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">跳过张量收集</text>
+<rect x="1210" y="232" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="1361.5" y="277" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">返回 None</text>
+<text x="1361.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">调用方走普通路径</text>
+<rect x="36" y="362" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="430" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">进程 1</text>
+<rect x="256" y="362" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="407.5" y="407" text-anchor="middle" font-weight="600" fill="#006960" font-size="32">局部编码成功</text>
+<text x="407.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">已有临时结果</text>
+<rect x="574" y="362" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="725.5" y="407" text-anchor="middle" font-weight="600" fill="#006960" font-size="32">失败标记 0</text>
+<text x="725.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">参加同一次归约</text>
+<rect x="892" y="362" width="303" height="114" rx="10" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="1043.5" y="407" text-anchor="middle" font-weight="600" fill="#265473" font-size="32">收到非零结果</text>
+<text x="1043.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">丢弃临时结果</text>
+<rect x="1210" y="362" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="1361.5" y="407" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">返回 None</text>
+<text x="1361.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">调用方走普通路径</text>
+<rect x="36" y="492" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="560" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">通信组</text>
+<rect x="256" y="492" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="407.5" y="537" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">各自计算</text>
+<text x="407.5" y="583" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">尚未交换结果</text>
+<rect x="574" y="492" width="621" height="114" rx="10" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="884.5" y="537" text-anchor="middle" font-weight="600" fill="#265473" font-size="32">汇总失败标记</text>
+<text x="884.5" y="583" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">all_reduce 后两边都得到 1</text>
+<rect x="1210" y="492" width="303" height="114" rx="10" fill="#FBE9DE" stroke="none" stroke-width="2"/>
+<text x="1361.5" y="537" text-anchor="middle" font-weight="600" fill="#933E20" font-size="32">跳过 gather</text>
+<text x="1361.5" y="583" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">共同回退</text>
+<path d="M45 644 L1515 644" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="46" y="680" width="15" height="15" rx="4" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="82" y="698" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">先交换失败标记，再决定是否收集张量。两边必须执行相同的通信步骤。</text>
+</g>
+</svg>

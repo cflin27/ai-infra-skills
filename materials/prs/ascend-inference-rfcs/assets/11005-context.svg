@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="759" viewBox="0 0 1560 759" role="img" aria-labelledby="title desc">
+<title id="title">两段音频如何与视觉编码并行？</title>
+<desc id="desc">A 与 B 共用一个 CPU 工作线程。第一段先完成，第二段在消费时仍可能需要等待。</desc>
+<rect width="1560" height="759" fill="#FCFBF7"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="42" y="38" width="7" height="64" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="73" y="86" text-anchor="start" font-weight="600" fill="#192E34" font-size="46">两段音频共用一个后台线程</text>
+<text x="1515" y="82" text-anchor="end" font-weight="600" fill="#006960" font-size="29">线程模型   /   #11005</text>
+<path d="M256 215 L559 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="407" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">提交 A、B</text>
+<path d="M574 215 L877 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="725" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">视觉编码期间</text>
+<path d="M892 215 L1195 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="1043" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">消费 A</text>
+<path d="M1210 215 L1513 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="1361" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">消费 B 与退出</text>
+<rect x="36" y="232" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="300" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">主线程</text>
+<rect x="256" y="232" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="407.5" y="277" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">提交两项任务</text>
+<text x="407.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">按序保留 Future</text>
+<rect x="574" y="232" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="725.5" y="277" text-anchor="middle" font-weight="600" fill="#006960" font-size="32">编码参考图或视频</text>
+<text x="725.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">使用视觉 VAE</text>
+<rect x="892" y="232" width="303" height="114" rx="10" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="1043.5" y="277" text-anchor="middle" font-weight="600" fill="#265473" font-size="32">编码 A</text>
+<text x="1043.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">使用音频 VAE</text>
+<rect x="1210" y="232" width="303" height="114" rx="10" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="1361.5" y="277" text-anchor="middle" font-weight="600" fill="#265473" font-size="32">等待并编码 B</text>
+<text x="1361.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">回收线程池</text>
+<rect x="36" y="362" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="430" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">CPU 线程</text>
+<rect x="256" y="362" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="407.5" y="407" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">等待任务</text>
+<text x="407.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">请求内创建</text>
+<rect x="574" y="362" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="725.5" y="407" text-anchor="middle" font-weight="600" fill="#006960" font-size="32">准备波形 A</text>
+<text x="725.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">按需重采样</text>
+<rect x="892" y="362" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="1043.5" y="407" text-anchor="middle" font-weight="600" fill="#006960" font-size="32">准备波形 B</text>
+<text x="1043.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">与编码 A 重叠</text>
+<rect x="1210" y="362" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="1361.5" y="407" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">交回 B</text>
+<text x="1361.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">工作结束</text>
+<rect x="36" y="492" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="560" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">异常分支</text>
+<rect x="256" y="492" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="407.5" y="537" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">已入队</text>
+<text x="407.5" y="583" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">A 先于 B</text>
+<rect x="574" y="492" width="303" height="114" rx="10" fill="#FBE9DE" stroke="none" stroke-width="2"/>
+<text x="725.5" y="537" text-anchor="middle" font-weight="600" fill="#933E20" font-size="32">视觉编码失败</text>
+<text x="725.5" y="583" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">进入 finally</text>
+<rect x="892" y="492" width="621" height="114" rx="10" fill="#FBE9DE" stroke="none" stroke-width="2"/>
+<text x="1202.5" y="537" text-anchor="middle" font-weight="600" fill="#933E20" font-size="32">取消排队任务，等待已开始的任务结束</text>
+<text x="1202.5" y="582" text-anchor="middle" font-weight="400" fill="#405961" font-size="26">shutdown(wait=True, cancel_futures=True)</text>
+<path d="M45 644 L1515 644" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="46" y="680" width="15" height="15" rx="4" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="82" y="698" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">主线程按输入顺序取结果。后台只准备波形，音频编码仍在主线程执行。</text>
+</g>
+</svg>

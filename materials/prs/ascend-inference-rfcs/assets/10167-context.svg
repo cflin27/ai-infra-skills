@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="759" viewBox="0 0 1560 759" role="img" aria-labelledby="title desc">
+<title id="title">跨片轮转时，窗口边界能否把编号清零？</title>
+<desc id="desc">图中列出两个进程的实际任务号。两个时间片合计 56 块，每个进程各算 7 块。</desc>
+<rect width="1560" height="759" fill="#FCFBF7"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="42" y="38" width="7" height="64" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="73" y="86" text-anchor="start" font-weight="600" fill="#192E34" font-size="46">跨过时间片，任务编号仍然连续</text>
+<text x="1515" y="82" text-anchor="end" font-weight="600" fill="#006960" font-size="29">进程分工   /   #10167</text>
+<path d="M256 215 L559 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="407" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">时间片 0</text>
+<path d="M574 215 L877 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="725" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">时间片 1</text>
+<path d="M892 215 L1195 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="1043" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">收集与核对</text>
+<path d="M1210 215 L1513 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="1361" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">还原空间顺序</text>
+<rect x="36" y="232" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="300" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">进程 0</text>
+<rect x="256" y="232" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="407.5" y="276" text-anchor="middle" font-weight="600" fill="#006960" font-size="29">0 · 8 · 16 · 24</text>
+<text x="407.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">4 次前向</text>
+<rect x="574" y="232" width="303" height="114" rx="10" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="725.5" y="277" text-anchor="middle" font-weight="600" fill="#265473" font-size="32">32 · 40 · 48</text>
+<text x="725.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">3 次前向</text>
+<rect x="892" y="232" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="1043.5" y="277" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">提交 7 项</text>
+<text x="1043.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">按本地计算顺序</text>
+<rect x="1210" y="232" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="1361.5" y="277" text-anchor="middle" font-weight="600" fill="#006960" font-size="32">按编号归位</text>
+<text x="1361.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">0 回到第一片首格</text>
+<rect x="36" y="362" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="430" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">进程 4</text>
+<rect x="256" y="362" width="303" height="114" rx="10" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="407.5" y="407" text-anchor="middle" font-weight="600" fill="#265473" font-size="32">4 · 12 · 20</text>
+<text x="407.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">3 次前向</text>
+<rect x="574" y="362" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="725.5" y="405" text-anchor="middle" font-weight="600" fill="#006960" font-size="25">28 · 36 · 44 · 52</text>
+<text x="725.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">4 次前向</text>
+<rect x="892" y="362" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="1043.5" y="407" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">提交 7 项</text>
+<text x="1043.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">按本地计算顺序</text>
+<rect x="1210" y="362" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="1361.5" y="407" text-anchor="middle" font-weight="600" fill="#006960" font-size="32">按编号归位</text>
+<text x="1361.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">28 回到第二片首格</text>
+<rect x="36" y="492" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="560" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">全组</text>
+<rect x="256" y="492" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="407.5" y="537" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">编号 0 至 27</text>
+<text x="407.5" y="582" text-anchor="middle" font-weight="400" fill="#405961" font-size="27">进程 0 至 3 各多 1 块</text>
+<rect x="574" y="492" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="725.5" y="537" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">编号 28 至 55</text>
+<text x="725.5" y="582" text-anchor="middle" font-weight="400" fill="#405961" font-size="27">进程 4 至 7 各多 1 块</text>
+<rect x="892" y="492" width="303" height="114" rx="10" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="1043.5" y="537" text-anchor="middle" font-weight="600" fill="#265473" font-size="32">汇集 56 项</text>
+<text x="1043.5" y="583" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">核对各进程项数</text>
+<rect x="1210" y="492" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="1361.5" y="537" text-anchor="middle" font-weight="600" fill="#006960" font-size="32">逐片融合</text>
+<text x="1361.5" y="583" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">保留原来的邻接关系</text>
+<path d="M45 644 L1515 644" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="46" y="680" width="15" height="15" rx="4" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="82" y="698" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">每片 28 块，8 个进程轮转。第二片的第一个任务编号是 28，轮到进程 4。</text>
+</g>
+</svg>

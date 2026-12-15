@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="912" viewBox="0 0 1560 912" role="img" aria-labelledby="title desc">
+<title id="title">同一个 Linear 有两个名字，谁决定它能否被替换？</title>
+<desc id="desc">配置负责描述范围，后端适配层决定哪些对象可以安全地原位转换。</desc>
+<rect width="1560" height="912" fill="#FCFBF7"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="42" y="38" width="7" height="64" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="73" y="86" text-anchor="start" font-weight="600" fill="#192E34" font-size="46">共享权重的选层规则</text>
+<text x="1515" y="82" text-anchor="end" font-weight="600" fill="#006960" font-size="29">对象关系   /   #1475</text>
+<rect x="45" y="145" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="47" y="147" width="593" height="77" rx="12" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<rect x="47" y="210" width="593" height="15" rx="0" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<text x="70" y="198" text-anchor="start" font-weight="600" fill="#192E34" font-size="34">QuantizeConfig</text>
+<text x="71" y="277" text-anchor="start" font-weight="400" fill="#192E34" font-size="28">regional_quantize · repeated_blocks</text>
+<text x="71" y="341" text-anchor="start" font-weight="400" fill="#405961" font-size="31">filter_fn · exclude_layers</text>
+<path d="M70 300 L617 300" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="918" y="145" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="920" y="147" width="593" height="77" rx="12" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<rect x="920" y="210" width="593" height="15" rx="0" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="943" y="198" text-anchor="start" font-weight="600" fill="#265473" font-size="34">quantize_mindiesd()</text>
+<text x="944" y="278" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">统计对象的引用次数</text>
+<text x="944" y="341" text-anchor="start" font-weight="400" fill="#405961" font-size="31">生成候选路径与保留路径</text>
+<path d="M943 300 L1490 300" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="45" y="519" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="47" y="521" width="593" height="77" rx="12" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<rect x="47" y="584" width="593" height="15" rx="0" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="70" y="572" text-anchor="start" font-weight="600" fill="#006960" font-size="34">nn.Linear</text>
+<text x="71" y="652" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">多个路径可指向同一实例</text>
+<text x="71" y="715" text-anchor="start" font-weight="400" fill="#405961" font-size="31">保留层要求对象身份不变</text>
+<path d="M70 674 L617 674" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="918" y="519" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="920" y="521" width="593" height="77" rx="12" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<rect x="920" y="584" width="593" height="15" rx="0" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<text x="943" y="572" text-anchor="start" font-weight="600" fill="#192E34" font-size="34">原位转换与校验</text>
+<text x="944" y="652" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">fallback_layers 指定浮点层</text>
+<text x="944" y="715" text-anchor="start" font-weight="400" fill="#405961" font-size="31">适配器逐层检查 INT8 权重</text>
+<path d="M943 674 L1490 674" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<path d="M642 272 L918 272" stroke="#265473" stroke-width="3" fill="none"/>
+<polygon points="902,263 918,272 902,281" fill="#265473"/>
+<text x="780" y="242" text-anchor="middle" font-weight="600" fill="#265473" font-size="27">选层规则</text>
+<path d="M1216 380 L1216 516" stroke="#006960" stroke-width="3" fill="none"/>
+<polygon points="1207,500 1216,516 1225,500" fill="#006960"/>
+<rect x="976" y="416" width="480" height="53" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="1216" y="452" text-anchor="middle" font-weight="600" fill="#006960" font-size="28">传递保留名单</text>
+<path d="M918 646 L642 646" stroke="#265473" stroke-width="3" fill="none"/>
+<polygon points="658,637 642,646 658,655" fill="#265473"/>
+<text x="780" y="616" text-anchor="middle" font-weight="600" fill="#265473" font-size="27">核对保留层</text>
+<path d="M45 797 L1515 797" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="46" y="833" width="15" height="15" rx="4" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="82" y="851" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">转换前看哪些名字指向同一对象，转换后按原路径检查替换结果。</text>
+</g>
+</svg>

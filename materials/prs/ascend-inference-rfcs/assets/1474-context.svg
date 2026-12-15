@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="912" viewBox="0 0 1560 912" role="img" aria-labelledby="title desc">
+<title id="title">谁来选卡，谁持有推理管线？</title>
+<desc id="desc">驱动端决定能否启动。权重、设备句柄和实际推理都留在工作进程内。</desc>
+<rect width="1560" height="912" fill="#FCFBF7"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="42" y="38" width="7" height="64" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="73" y="86" text-anchor="start" font-weight="600" fill="#192E34" font-size="46">Ray 单卡推理的进程边界</text>
+<text x="1515" y="82" text-anchor="end" font-weight="600" fill="#006960" font-size="29">组件关系   /   #1474</text>
+<rect x="45" y="145" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="47" y="147" width="593" height="77" rx="12" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<rect x="47" y="210" width="593" height="15" rx="0" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<text x="70" y="198" text-anchor="start" font-weight="600" fill="#192E34" font-size="34">prepare_ray_model</text>
+<text x="71" y="278" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">校验任务、精度与预热次数</text>
+<text x="71" y="341" text-anchor="start" font-weight="400" fill="#405961" font-size="31">不接受多进程 NPU 组合</text>
+<path d="M70 300 L617 300" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="918" y="145" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="920" y="147" width="593" height="77" rx="12" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<rect x="920" y="210" width="593" height="15" rx="0" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="943" y="198" text-anchor="start" font-weight="600" fill="#265473" font-size="34">_worker_pipeline_factory</text>
+<text x="944" y="278" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">复制配置，改用本地执行器</text>
+<text x="944" y="341" text-anchor="start" font-weight="400" fill="#405961" font-size="31">返回 build_pipeline 闭包</text>
+<path d="M943 300 L1490 300" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="45" y="519" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="47" y="521" width="593" height="77" rx="12" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<rect x="47" y="584" width="593" height="15" rx="0" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="70" y="572" text-anchor="start" font-weight="600" fill="#006960" font-size="34">DiTPipelineWorker</text>
+<text x="71" y="652" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">_bind_ray_npu() 绑定设备</text>
+<text x="71" y="715" text-anchor="start" font-weight="400" fill="#405961" font-size="31">call() 接收每次请求</text>
+<path d="M70 674 L617 674" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="918" y="519" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="920" y="521" width="593" height="77" rx="12" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<rect x="920" y="584" width="593" height="15" rx="0" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<text x="943" y="572" text-anchor="start" font-weight="600" fill="#192E34" font-size="34">DiffusionPipeline</text>
+<text x="944" y="652" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">工作进程内构建的模型管线</text>
+<text x="944" y="715" text-anchor="start" font-weight="400" fill="#405961" font-size="31">同一个 worker 可多次调用</text>
+<path d="M943 674 L1490 674" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<path d="M642 272 L918 272" stroke="#265473" stroke-width="3" fill="none"/>
+<polygon points="902,263 918,272 902,281" fill="#265473"/>
+<text x="780" y="242" text-anchor="middle" font-weight="600" fill="#265473" font-size="27">自动传输</text>
+<path d="M343 380 L343 516" stroke="#006960" stroke-width="3" fill="none"/>
+<polygon points="334,500 343,516 352,500" fill="#006960"/>
+<rect x="103" y="416" width="480" height="53" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="343" y="452" text-anchor="middle" font-weight="600" fill="#006960" font-size="28">经 Ray 分配资源并启动</text>
+<path d="M1216 380 L1216 516" stroke="#006960" stroke-width="3" fill="none"/>
+<polygon points="1207,500 1216,516 1225,500" fill="#006960"/>
+<rect x="976" y="416" width="480" height="53" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="1216" y="452" text-anchor="middle" font-weight="600" fill="#006960" font-size="28">在工作进程执行工厂函数</text>
+<path d="M642 646 L918 646" stroke="#265473" stroke-width="3" fill="none"/>
+<polygon points="902,637 918,646 902,655" fill="#265473"/>
+<text x="780" y="616" text-anchor="middle" font-weight="600" fill="#265473" font-size="27">持有 pipe</text>
+<path d="M45 797 L1515 797" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="46" y="833" width="15" height="15" rx="4" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="82" y="851" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">上排是驱动进程，下排是工作进程。设备编号以工作进程可见的范围为准。</text>
+</g>
+</svg>

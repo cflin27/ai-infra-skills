@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1108" viewBox="0 0 1560 1108" role="img" aria-labelledby="title desc">
+<title id="title">由谁决定搬哪些权重，谁负责执行编码？</title>
+<desc id="desc">上下文的入口和退出都由原设备管理逻辑处理，编码器不需要知道模型的卸载策略。</desc>
+<rect width="1560" height="1108" fill="#FCFBF7"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="42" y="38" width="7" height="64" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="73" y="86" text-anchor="start" font-weight="600" fill="#192E34" font-size="46">视觉编码与权重搬运分工</text>
+<text x="1515" y="82" text-anchor="end" font-weight="600" fill="#006960" font-size="29">调用时序   /   #9494</text>
+<rect x="38" y="137" width="448" height="78" rx="10" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<rect x="38" y="151" width="6" height="50" rx="3" fill="#192E34" stroke="none" stroke-width="2"/>
+<text x="262" y="188" text-anchor="middle" font-weight="600" fill="#192E34" font-size="33">encode_media</text>
+<path d="M262 215 L262 932" stroke="#CFDAD8" stroke-width="2" fill="none" stroke-dasharray="9 8"/>
+<rect x="556" y="137" width="448" height="78" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<rect x="556" y="151" width="6" height="50" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="780" y="188" text-anchor="middle" font-weight="600" fill="#006960" font-size="33">管线的组件回调</text>
+<path d="M780 215 L780 932" stroke="#CFDAD8" stroke-width="2" fill="none" stroke-dasharray="9 8"/>
+<rect x="1074" y="137" width="448" height="78" rx="10" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<rect x="1074" y="151" width="6" height="50" rx="3" fill="#265473" stroke="none" stroke-width="2"/>
+<text x="1298" y="188" text-anchor="middle" font-weight="600" fill="#265473" font-size="33">设备管理与视觉 VAE</text>
+<path d="M1298 215 L1298 932" stroke="#CFDAD8" stroke-width="2" fill="none" stroke-dasharray="9 8"/>
+<rect x="279.0" y="239" width="484" height="43" rx="2" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="521" y="271" text-anchor="middle" font-weight="400" fill="#192E34" font-size="32">申请视觉 VAE 的使用范围</text>
+<path d="M262 293 L780 293" stroke="#192E34" stroke-width="3" fill="none"/>
+<polygon points="764,284 780,293 764,302" fill="#192E34"/>
+<text x="12" y="280" text-anchor="start" font-weight="400" fill="#405961" font-size="24">01</text>
+<rect x="569" y="329" width="422" height="58" rx="10" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<text x="780" y="368" text-anchor="middle" font-weight="600" fill="#192E34" font-size="30">核对是否为当前 video_vae</text>
+<text x="12" y="367" text-anchor="start" font-weight="400" fill="#405961" font-size="24">02</text>
+<rect x="797.0" y="413" width="484" height="43" rx="2" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="1039" y="445" text-anchor="middle" font-weight="400" fill="#192E34" font-size="32">传入 encoder_component</text>
+<path d="M780 467 L1298 467" stroke="#192E34" stroke-width="3" fill="none"/>
+<polygon points="1282,458 1298,467 1282,476" fill="#192E34"/>
+<text x="12" y="454" text-anchor="start" font-weight="400" fill="#405961" font-size="24">03</text>
+<rect x="279.0" y="500" width="1002" height="43" rx="2" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="780" y="532" text-anchor="middle" font-weight="400" fill="#265473" font-size="32">编码组件已就绪</text>
+<path d="M1298 554 L262 554" stroke="#265473" stroke-width="3" fill="none" stroke-dasharray="9 8"/>
+<polygon points="278,545 262,554 278,563" fill="#265473"/>
+<text x="12" y="541" text-anchor="start" font-weight="400" fill="#405961" font-size="24">04</text>
+<rect x="279.0" y="587" width="1002" height="43" rx="2" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="780" y="619" text-anchor="middle" font-weight="400" fill="#192E34" font-size="32">调用原 video_vae 编码</text>
+<path d="M262 641 L1298 641" stroke="#192E34" stroke-width="3" fill="none"/>
+<polygon points="1282,632 1298,641 1282,650" fill="#192E34"/>
+<text x="12" y="628" text-anchor="start" font-weight="400" fill="#405961" font-size="24">05</text>
+<rect x="279.0" y="674" width="1002" height="43" rx="2" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="780" y="706" text-anchor="middle" font-weight="400" fill="#006960" font-size="32">返回编码结果</text>
+<path d="M1298 728 L262 728" stroke="#006960" stroke-width="3" fill="none" stroke-dasharray="9 8"/>
+<polygon points="278,719 262,728 278,737" fill="#006960"/>
+<text x="12" y="715" text-anchor="start" font-weight="400" fill="#405961" font-size="24">06</text>
+<rect x="279.0" y="761" width="484" height="43" rx="2" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="521" y="793" text-anchor="middle" font-weight="400" fill="#192E34" font-size="32">离开作用域，交回管理权</text>
+<path d="M262 815 L780 815" stroke="#192E34" stroke-width="3" fill="none"/>
+<polygon points="764,806 780,815 764,824" fill="#192E34"/>
+<text x="12" y="802" text-anchor="start" font-weight="400" fill="#405961" font-size="24">07</text>
+<rect x="797.0" y="848" width="484" height="43" rx="2" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="1039" y="880" text-anchor="middle" font-weight="400" fill="#006960" font-size="32">按原策略卸载</text>
+<path d="M780 902 L1298 902" stroke="#006960" stroke-width="3" fill="none"/>
+<polygon points="1282,893 1298,902 1282,911" fill="#006960"/>
+<text x="12" y="889" text-anchor="start" font-weight="400" fill="#405961" font-size="24">08</text>
+<path d="M45 993 L1515 993" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="46" y="1029" width="15" height="15" rx="4" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="82" y="1047" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">原 VAE 负责计算。编码代理只决定这一阶段需要搬入哪些参数。</text>
+</g>
+</svg>

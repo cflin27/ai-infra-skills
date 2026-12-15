@@ -9,6 +9,17 @@
 
 2026 年 12 月 15 日新增 Cache-DiT #1530，其余条目保留 12 月 14 日归档时的状态。9 篇对应已合入的 PR，9 篇对应待合入的 PR。文中的 Approved、Reviewing 和 Draft 记录代码 PR 的状态。后续进展见各项目的 PR 页面。
 
+## 按设计问题查阅
+
+各篇第 3.1.1 节从一个具体问题展开，图下说明设计取舍，并链接到对应版本的源码或使用指南。
+
+| 设计视角 | 可直接查看的例子 |
+| --- | --- |
+| 类与对象关系 | [#11004 音频 VAE 的权重由谁搬运](vllm-omni/11004%EF%BC%88%E5%BE%85%E5%90%88%E5%85%A5%EF%BC%89.md#design-context) <br> [#9280 从空间块到时间窗计划](vllm-omni/9280%EF%BC%88%E5%BE%85%E5%90%88%E5%85%A5%EF%BC%89.md#design-context) <br> [#1475 共享权重的选层规则](cache-dit/1475.md#design-context) <br> [#1503 用层名关联转换前后的对象](cache-dit/1503.md#design-context) |
+| 组件边界 | [#1474 Ray 单卡推理的进程边界](cache-dit/1474.md#design-context) <br> [#1502 模型配置和采样参数分开传递](cache-dit/1502.md#design-context) <br> [#1081 预览和发布共用一套站点检查](mindie-sd/1081.md#design-context) |
+| 线程与进程协作 | [#11005 两段音频共用一个后台线程](vllm-omni/11005%EF%BC%88%E5%BE%85%E5%90%88%E5%85%A5%EF%BC%89.md#design-context) <br> [#1499 第二个进程启动失败时](cache-dit/1499.md#design-context) <br> [#11003 一张卡取块失败，全组如何回退](vllm-omni/11003%EF%BC%88%E5%BE%85%E5%90%88%E5%85%A5%EF%BC%89.md#design-context) <br> [#10167 跨过时间片，任务编号仍然连续](vllm-omni/10167%EF%BC%88%E5%BE%85%E5%90%88%E5%85%A5%EF%BC%89.md#design-context) |
+| 调用与返回 | [#1530 在 Accelerate 钩子内接入缓存](cache-dit/1530.md#design-context) <br> [#1494 一次加载，只量化一次](cache-dit/1494.md#design-context) <br> [#9494 视觉编码与权重搬运分工](vllm-omni/9494%EF%BC%88%E5%BE%85%E5%90%88%E5%85%A5%EF%BC%89.md#design-context) <br> [#9468 逐帧归一化如何保持帧序](vllm-omni/9468%EF%BC%88%E5%BE%85%E5%90%88%E5%85%A5%EF%BC%89.md#design-context) <br> [#9467 卷积权重切片的复用范围](vllm-omni/9467%EF%BC%88%E5%BE%85%E5%90%88%E5%85%A5%EF%BC%89.md#design-context) <br> [#11205 跳过空间填充前的两次检查](vllm-omni/11205%EF%BC%88%E5%BE%85%E5%90%88%E5%85%A5%EF%BC%89.md#design-context) <br> [#1504 参考图编辑中的前缀复用](cache-dit/1504.md#design-context) |
+
 ## Cache-DiT · 推理服务、量化与应用
 
 | 上游 PR | 设计文档 |

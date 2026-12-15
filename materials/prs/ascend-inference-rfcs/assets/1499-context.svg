@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="759" viewBox="0 0 1560 759" role="img" aria-labelledby="title desc">
+<title id="title">第二个进程启动失败，谁来收回第一个？</title>
+<desc id="desc">示例故意让第二次创建失败。父进程只回收自己已经启动且尚未收尾的子进程。</desc>
+<rect width="1560" height="759" fill="#FCFBF7"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="42" y="38" width="7" height="64" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="73" y="86" text-anchor="start" font-weight="600" fill="#192E34" font-size="46">第二个进程启动失败时</text>
+<text x="1515" y="82" text-anchor="end" font-weight="600" fill="#006960" font-size="29">进程模型   /   #1499</text>
+<path d="M256 215 L559 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="407" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">分配环境</text>
+<path d="M574 215 L877 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="725" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">创建 rank 0</text>
+<path d="M892 215 L1195 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="1043" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">创建 rank 1</text>
+<path d="M1210 215 L1513 215" stroke="#006960" stroke-width="2" fill="none"/>
+<text x="1361" y="190" text-anchor="middle" font-weight="600" fill="#006960" font-size="31">异常清理</text>
+<rect x="36" y="232" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="300" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">父进程</text>
+<rect x="256" y="232" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="407.5" y="277" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">计算进程数</text>
+<text x="407.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">准备通信地址</text>
+<rect x="574" y="232" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="725.5" y="277" text-anchor="middle" font-weight="600" fill="#006960" font-size="32">登记进程句柄</text>
+<text x="725.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">pending 含 0</text>
+<rect x="892" y="232" width="303" height="114" rx="10" fill="#FBE9DE" stroke="none" stroke-width="2"/>
+<text x="1043.5" y="277" text-anchor="middle" font-weight="600" fill="#933E20" font-size="32">创建失败</text>
+<text x="1043.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">进入 finally</text>
+<rect x="1210" y="232" width="303" height="114" rx="10" fill="#FBE9DE" stroke="none" stroke-width="2"/>
+<text x="1361.5" y="277" text-anchor="middle" font-weight="600" fill="#933E20" font-size="32">终止，再等待</text>
+<text x="1361.5" y="323" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">回收进程 0</text>
+<rect x="36" y="362" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="430" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">rank 0</text>
+<rect x="256" y="362" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="407.5" y="407" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">尚未创建</text>
+<text x="407.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">—</text>
+<rect x="574" y="362" width="303" height="114" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="725.5" y="407" text-anchor="middle" font-weight="600" fill="#006960" font-size="32">继承可见设备</text>
+<text x="725.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">LOCAL_RANK=0</text>
+<rect x="892" y="362" width="303" height="114" rx="10" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="1043.5" y="407" text-anchor="middle" font-weight="600" fill="#265473" font-size="32">等待同伴</text>
+<text x="1043.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">等待组网</text>
+<rect x="1210" y="362" width="303" height="114" rx="10" fill="#FBE9DE" stroke="none" stroke-width="2"/>
+<text x="1361.5" y="407" text-anchor="middle" font-weight="600" fill="#933E20" font-size="32">响应终止</text>
+<text x="1361.5" y="453" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">退出进程</text>
+<rect x="36" y="492" width="204" height="114" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="138" y="560" text-anchor="middle" font-weight="600" fill="#192E34" font-size="31">rank 1</text>
+<rect x="256" y="492" width="621" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="566.5" y="537" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">尚未创建</text>
+<text x="566.5" y="583" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">—</text>
+<rect x="892" y="492" width="303" height="114" rx="10" fill="#FBE9DE" stroke="none" stroke-width="2"/>
+<text x="1043.5" y="537" text-anchor="middle" font-weight="600" fill="#933E20" font-size="32">创建失败</text>
+<text x="1043.5" y="583" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">未取得句柄</text>
+<rect x="1210" y="492" width="303" height="114" rx="10" fill="#F0F1ED" stroke="none" stroke-width="2"/>
+<text x="1361.5" y="537" text-anchor="middle" font-weight="600" fill="#192E34" font-size="32">无需处理</text>
+<text x="1361.5" y="583" text-anchor="middle" font-weight="400" fill="#405961" font-size="28">未登记</text>
+<path d="M45 644 L1515 644" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="46" y="680" width="15" height="15" rx="4" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="82" y="698" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">父进程先终止仍在运行的子进程，再逐个等待它们退出。</text>
+</g>
+</svg>

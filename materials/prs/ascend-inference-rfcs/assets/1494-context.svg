@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1021" viewBox="0 0 1560 1021" role="img" aria-labelledby="title desc">
+<title id="title">同一个 worker 内，两条优化路径如何分工？</title>
+<desc id="desc">通用入口跳过量化，专用入口仍持有配置。两处参数的取值有意不同。</desc>
+<rect width="1560" height="1021" fill="#FCFBF7"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="42" y="38" width="7" height="64" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="73" y="86" text-anchor="start" font-weight="600" fill="#192E34" font-size="46">一次加载，只量化一次</text>
+<text x="1515" y="82" text-anchor="end" font-weight="600" fill="#006960" font-size="29">启动时序   /   #1494</text>
+<rect x="38" y="137" width="448" height="78" rx="10" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<rect x="38" y="151" width="6" height="50" rx="3" fill="#192E34" stroke="none" stroke-width="2"/>
+<text x="262" y="188" text-anchor="middle" font-weight="600" fill="#192E34" font-size="33">DiTPipelineWorker</text>
+<path d="M262 215 L262 845" stroke="#CFDAD8" stroke-width="2" fill="none" stroke-dasharray="9 8"/>
+<rect x="556" y="137" width="448" height="78" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<rect x="556" y="151" width="6" height="50" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="780" y="188" text-anchor="middle" font-weight="600" fill="#006960" font-size="33">通用缓存入口</text>
+<path d="M780 215 L780 845" stroke="#CFDAD8" stroke-width="2" fill="none" stroke-dasharray="9 8"/>
+<rect x="1074" y="137" width="448" height="78" rx="10" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<rect x="1074" y="151" width="6" height="50" rx="3" fill="#265473" stroke="none" stroke-width="2"/>
+<text x="1298" y="188" text-anchor="middle" font-weight="600" fill="#265473" font-size="33">MindIE-SD 适配层</text>
+<path d="M1298 215 L1298 845" stroke="#CFDAD8" stroke-width="2" fill="none" stroke-dasharray="9 8"/>
+<rect x="51" y="242" width="422" height="58" rx="10" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<text x="262" y="281" text-anchor="middle" font-weight="600" fill="#192E34" font-size="30">保留独立的量化配置</text>
+<text x="12" y="280" text-anchor="start" font-weight="400" fill="#405961" font-size="24">01</text>
+<rect x="279.0" y="326" width="484" height="43" rx="2" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="521" y="358" text-anchor="middle" font-weight="400" fill="#192E34" font-size="32">传入 quantize_config=None</text>
+<path d="M262 380 L780 380" stroke="#192E34" stroke-width="3" fill="none"/>
+<polygon points="764,371 780,380 764,389" fill="#192E34"/>
+<text x="12" y="367" text-anchor="start" font-weight="400" fill="#405961" font-size="24">02</text>
+<rect x="279.0" y="413" width="484" height="43" rx="2" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="521" y="445" text-anchor="middle" font-weight="400" fill="#265473" font-size="32">返回已装缓存的管线</text>
+<path d="M780 467 L262 467" stroke="#265473" stroke-width="3" fill="none" stroke-dasharray="9 8"/>
+<polygon points="278,458 262,467 278,476" fill="#265473"/>
+<text x="12" y="454" text-anchor="start" font-weight="400" fill="#405961" font-size="24">03</text>
+<rect x="279.0" y="500" width="1002" height="43" rx="2" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="780" y="532" text-anchor="middle" font-weight="400" fill="#192E34" font-size="32">传入管线和保留的量化配置</text>
+<path d="M262 554 L1298 554" stroke="#192E34" stroke-width="3" fill="none"/>
+<polygon points="1282,545 1298,554 1282,563" fill="#192E34"/>
+<text x="12" y="541" text-anchor="start" font-weight="400" fill="#405961" font-size="24">04</text>
+<rect x="1087" y="590" width="422" height="58" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="1298" y="629" text-anchor="middle" font-weight="600" fill="#006960" font-size="30">转换并核验 Transformer</text>
+<text x="12" y="628" text-anchor="start" font-weight="400" fill="#405961" font-size="24">05</text>
+<rect x="279.0" y="674" width="1002" height="43" rx="2" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="780" y="706" text-anchor="middle" font-weight="400" fill="#006960" font-size="32">完成权重转换</text>
+<path d="M1298 728 L262 728" stroke="#006960" stroke-width="3" fill="none" stroke-dasharray="9 8"/>
+<polygon points="278,719 262,728 278,737" fill="#006960"/>
+<text x="12" y="715" text-anchor="start" font-weight="400" fill="#405961" font-size="24">06</text>
+<rect x="51" y="764" width="422" height="58" rx="10" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="262" y="803" text-anchor="middle" font-weight="600" fill="#006960" font-size="30">放置其余组件，按需编译</text>
+<text x="12" y="802" text-anchor="start" font-weight="400" fill="#405961" font-size="24">07</text>
+<path d="M45 906 L1515 906" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="46" y="942" width="15" height="15" rx="4" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="82" y="960" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">通用入口跳过量化。需要缓存时执行第 2、3 步，再由专用入口完成转换。</text>
+</g>
+</svg>

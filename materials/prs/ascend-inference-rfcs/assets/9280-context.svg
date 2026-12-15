@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="912" viewBox="0 0 1560 912" role="img" aria-labelledby="title desc">
+<title id="title">从一个空间块到全组一致的解码计划</title>
+<desc id="desc">任务记录真实几何形状。分桶结果用于计算各窗口的工作量，最终计划保留入选窗口和候选理由。</desc>
+<rect width="1560" height="912" fill="#FCFBF7"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif">
+<rect x="42" y="38" width="7" height="64" rx="3" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="73" y="86" text-anchor="start" font-weight="600" fill="#192E34" font-size="46">从空间块到时间窗计划</text>
+<text x="1515" y="82" text-anchor="end" font-weight="600" fill="#006960" font-size="29">类图   /   #9280</text>
+<rect x="45" y="145" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="47" y="147" width="593" height="77" rx="12" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<rect x="47" y="210" width="593" height="15" rx="0" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<text x="70" y="198" text-anchor="start" font-weight="600" fill="#192E34" font-size="34">TileTask</text>
+<text x="71" y="278" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">clip · spatial · shape · context</text>
+<text x="71" y="341" text-anchor="start" font-weight="400" fill="#405961" font-size="31">cost 为形状各维度的乘积</text>
+<path d="M70 300 L617 300" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="918" y="145" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="920" y="147" width="593" height="77" rx="12" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<rect x="920" y="210" width="593" height="15" rx="0" fill="#E5EEF4" stroke="none" stroke-width="2"/>
+<text x="943" y="198" text-anchor="start" font-weight="600" fill="#265473" font-size="34">TileBucket</text>
+<text x="944" y="278" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">shape 标记同形状的任务</text>
+<text x="944" y="341" text-anchor="start" font-weight="400" fill="#405961" font-size="31">ranks 记录各进程的任务下标</text>
+<path d="M943 300 L1490 300" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="45" y="519" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="47" y="521" width="593" height="77" rx="12" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<rect x="47" y="584" width="593" height="15" rx="0" fill="#E0F1EB" stroke="none" stroke-width="2"/>
+<text x="70" y="572" text-anchor="start" font-weight="600" fill="#006960" font-size="34">TemporalPlan</text>
+<text x="71" y="652" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">window · reason · candidates</text>
+<text x="71" y="715" text-anchor="start" font-weight="400" fill="#405961" font-size="31">optimized 判断窗口是否大于 1</text>
+<path d="M70 674 L617 674" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="918" y="519" width="597" height="234" rx="14" fill="white" stroke="#CFDAD8" stroke-width="2"/>
+<rect x="920" y="521" width="593" height="77" rx="12" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<rect x="920" y="584" width="593" height="15" rx="0" fill="#EEF1EF" stroke="none" stroke-width="2"/>
+<text x="943" y="572" text-anchor="start" font-weight="600" fill="#192E34" font-size="34">WindowAssignment</text>
+<text x="944" y="652" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">waste_units · extra_bytes</text>
+<text x="944" y="715" text-anchor="start" font-weight="400" fill="#405961" font-size="31">记录各进程的任务数和工作量</text>
+<path d="M943 674 L1490 674" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<path d="M642 272 L918 272" stroke="#265473" stroke-width="3" fill="none"/>
+<polygon points="902,263 918,272 902,281" fill="#265473"/>
+<text x="780" y="242" text-anchor="middle" font-weight="600" fill="#265473" font-size="27">按形状分桶</text>
+<path d="M1216 380 L1216 516" stroke="#006960" stroke-width="3" fill="none"/>
+<polygon points="1207,500 1216,516 1225,500" fill="#006960"/>
+<rect x="976" y="416" width="480" height="53" rx="10" fill="#FCFBF7" stroke="none" stroke-width="2"/>
+<text x="1216" y="452" text-anchor="middle" font-weight="600" fill="#006960" font-size="28">评估窗口，计入末尾短窗</text>
+<path d="M642 646 L918 646" stroke="#265473" stroke-width="3" fill="none"/>
+<polygon points="902,637 918,646 902,655" fill="#265473"/>
+<text x="780" y="616" text-anchor="middle" font-weight="600" fill="#265473" font-size="27">持有候选 0..*</text>
+<path d="M45 797 L1515 797" stroke="#CFDAD8" stroke-width="2" fill="none"/>
+<rect x="46" y="833" width="15" height="15" rx="4" fill="#006960" stroke="none" stroke-width="2"/>
+<text x="82" y="851" text-anchor="start" font-weight="400" fill="#192E34" font-size="31">预算先排除放不下的窗口。空闲工作量相同时，优先选较小的窗口。</text>
+</g>
+</svg>
