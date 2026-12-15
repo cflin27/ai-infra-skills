@@ -83,6 +83,13 @@ evidence and the next action to the existing work item.
   newly completed iteration. Keep tracking an expected merge through the
   existing tracking mechanism when configured.
 
+- When modifying a forward wrapper or an offload hook, exercise the full
+  lifecycle on both the target base and the candidate. Install the hook, enable
+  the feature, call forward, disable it, call forward again, then re-enable
+  it. Assert which wrapper runs, the hook call counts and output parity at
+  each stage. Record any pre-existing teardown failure and its scope.
+  [Cache-DiT #1530 review](https://github.com/vipshop/cache-dit/pull/1530#pullrequestreview-6341701362)
+
 ## Post-merge retrospective
 
 - Confirm the merge commit, final PR head, and exact validation revision. Keep

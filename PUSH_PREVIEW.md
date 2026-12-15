@@ -1,5 +1,9 @@
 # Push Preview: AI Infra Skills
 
+## Wrapper and offload hook lifecycle
+
+Exercise a forward after teardown and after re-enable. Compare the target base and candidate, and check hook invocations and output parity. [Cache-DiT #1530](https://github.com/vipshop/cache-dit/pull/1530)
+
 ## Illustrated Ascend RFCs
 
 Archive [17 design documents](materials/prs/ascend-inference-rfcs/) with 43 figures,
