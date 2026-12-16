@@ -17,6 +17,10 @@
 - No private prompts, datasets, media, or checkpoints.
 - No raw logs with full environment dumps.
 - No unpublished source patches.
+- Inspect embedded metadata in generated media as well as companion text files.
+  Save the original privately when metadata needs removal. Confirm that the
+  sanitized image decodes to the same RGB pixels before publishing and label
+  the artifact accordingly. [Cache-DiT #1542](https://github.com/vipshop/cache-dit/pull/1542)
 
 ## Consistency
 
