@@ -2,7 +2,7 @@
 
 ## MiniMax-H3 encoder residency on 3b04793d
 
-Archive matched [video](https://github.com/vllm-project/vllm-omni/pull/9494) and [audio](https://github.com/vllm-project/vllm-omni/pull/11004) encoder measurements, reproduction scripts and identical Ref2VA outputs.
+Archive matched [video](https://github.com/vllm-project/vllm-omni/pull/9494) and [audio](https://github.com/vllm-project/vllm-omni/pull/11004) encoder measurements, reproduction scripts and identical Ref2VA outputs. The audio rerun covers decoder cleanup after an encoder cache error.
 
 ## Wrapper and offload hook lifecycle
 
