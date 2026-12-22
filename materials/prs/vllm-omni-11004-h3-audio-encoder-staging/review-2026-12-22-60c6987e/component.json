@@ -1,0 +1,274 @@
+{
+  "summary": {
+    "base": {
+      "n": 6,
+      "mean": 142.89303170517087,
+      "median": 140.58111002668738,
+      "low": 128.22480034083128,
+      "high": 164.06863974407315,
+      "peak": 935284736,
+      "min_peak": 935284736,
+      "decoder_bytes": 259749444
+    },
+    "audio": {
+      "n": 6,
+      "mean": 80.54782155280311,
+      "median": 76.04319998063147,
+      "low": 63.092929776757956,
+      "high": 107.67782991752028,
+      "peak": 675282944,
+      "min_peak": 675282944,
+      "decoder_bytes": 0
+    }
+  },
+  "blocks": [
+    {
+      "modality": "audio",
+      "arm": "base",
+      "device": "Ascend950DT_9572",
+      "torch": "2.13.0+cpu",
+      "torch_npu": "2.13.0.post1",
+      "vllm": "0.35.0+empty",
+      "transformers": "5.19.0",
+      "numpy": "2.2.6",
+      "placement": [
+        {
+          "decoder_bytes": 259749444,
+          "decoder_on_device": 259749444
+        }
+      ],
+      "warmup": {
+        "ms": 149.96698033064604,
+        "start_bytes": 0,
+        "peak_bytes": 935284736,
+        "shape": [
+          320,
+          32
+        ],
+        "dtype": "torch.float32",
+        "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+      },
+      "measurements": [
+        {
+          "ms": 151.62647003307939,
+          "start_bytes": 0,
+          "peak_bytes": 935284736,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        },
+        {
+          "ms": 164.06863974407315,
+          "start_bytes": 0,
+          "peak_bytes": 935284736,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        },
+        {
+          "ms": 155.62014980241656,
+          "start_bytes": 0,
+          "peak_bytes": 935284736,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        }
+      ]
+    },
+    {
+      "modality": "audio",
+      "arm": "audio",
+      "device": "Ascend950DT_9572",
+      "torch": "2.13.0+cpu",
+      "torch_npu": "2.13.0.post1",
+      "vllm": "0.35.0+empty",
+      "transformers": "5.19.0",
+      "numpy": "2.2.6",
+      "placement": [
+        {
+          "decoder_bytes": 259749444,
+          "decoder_on_device": 0
+        }
+      ],
+      "warmup": {
+        "ms": 88.31237023696303,
+        "start_bytes": 0,
+        "peak_bytes": 675282944,
+        "shape": [
+          320,
+          32
+        ],
+        "dtype": "torch.float32",
+        "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+      },
+      "measurements": [
+        {
+          "ms": 76.6117600724101,
+          "start_bytes": 0,
+          "peak_bytes": 675282944,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        },
+        {
+          "ms": 63.092929776757956,
+          "start_bytes": 0,
+          "peak_bytes": 675282944,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        },
+        {
+          "ms": 75.47463988885283,
+          "start_bytes": 0,
+          "peak_bytes": 675282944,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        }
+      ]
+    },
+    {
+      "modality": "audio",
+      "arm": "audio",
+      "device": "Ascend950DT_9572",
+      "torch": "2.13.0+cpu",
+      "torch_npu": "2.13.0.post1",
+      "vllm": "0.35.0+empty",
+      "transformers": "5.19.0",
+      "numpy": "2.2.6",
+      "placement": [
+        {
+          "decoder_bytes": 259749444,
+          "decoder_on_device": 0
+        }
+      ],
+      "warmup": {
+        "ms": 95.14340991154313,
+        "start_bytes": 0,
+        "peak_bytes": 675282944,
+        "shape": [
+          320,
+          32
+        ],
+        "dtype": "torch.float32",
+        "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+      },
+      "measurements": [
+        {
+          "ms": 107.67782991752028,
+          "start_bytes": 0,
+          "peak_bytes": 675282944,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        },
+        {
+          "ms": 71.2063699029386,
+          "start_bytes": 0,
+          "peak_bytes": 675282944,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        },
+        {
+          "ms": 89.22339975833893,
+          "start_bytes": 0,
+          "peak_bytes": 675282944,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        }
+      ]
+    },
+    {
+      "modality": "audio",
+      "arm": "base",
+      "device": "Ascend950DT_9572",
+      "torch": "2.13.0+cpu",
+      "torch_npu": "2.13.0.post1",
+      "vllm": "0.35.0+empty",
+      "transformers": "5.19.0",
+      "numpy": "2.2.6",
+      "placement": [
+        {
+          "decoder_bytes": 259749444,
+          "decoder_on_device": 259749444
+        }
+      ],
+      "warmup": {
+        "ms": 154.06333981081843,
+        "start_bytes": 0,
+        "peak_bytes": 935284736,
+        "shape": [
+          320,
+          32
+        ],
+        "dtype": "torch.float32",
+        "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+      },
+      "measurements": [
+        {
+          "ms": 129.53575002029538,
+          "start_bytes": 0,
+          "peak_bytes": 935284736,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        },
+        {
+          "ms": 128.22480034083128,
+          "start_bytes": 0,
+          "peak_bytes": 935284736,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        },
+        {
+          "ms": 128.28238029032946,
+          "start_bytes": 0,
+          "peak_bytes": 935284736,
+          "shape": [
+            320,
+            32
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ec7ca4a3976849762592c3a2f356796f8b39a9d8171597a31df5e79420be2eb6"
+        }
+      ]
+    }
+  ]
+}

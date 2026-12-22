@@ -1,0 +1,26 @@
+{
+  "base": "3b04793d4dc370caf46ab76b661b7a29b6faa198",
+  "head": "60c6987e5ae3179588720e5f3be087b7ecab85e8",
+  "base_files": {
+    "recipes/MiniMaxAI/MiniMax-H3-NPU.md": "923d4391112485b9c232999d000fa3e3bc1b561320f085f0fe4ef79c84906746",
+    "tests/model_executor/models/test_minimax_h3_audio_encode_early.py": "c6f7ee37d361b1bb730f3c6e486a8dc1f0948212b8e63de44c9a4cb8e47f03ae",
+    "vllm_omni/diffusion/models/minimax_h3/pipeline_minimax_h3.py": "1d07386aa44296fadb6a82c21442b52395344705f9f2382e374030f3550917ba",
+    "vllm_omni/diffusion/models/minimax_h3/vae.py": "1a8919c74d9e4823667fc11c64eb21c11c70cfe5fee46cd817a694e80520b097",
+    "vllm_omni/model_executor/models/minimax_h3/encoder_processing.py": "f5a96cef775b4d56b935428b12b93315e51688e11d4f3fd3fd675f038564f236",
+    "vllm_omni/diffusion/offloader/module_residency.py": "bb5d0305b82cc863c8737c7ca329b7533a93cc488d74cb9f415f60db630d421c"
+  },
+  "head_files": {
+    "recipes/MiniMaxAI/MiniMax-H3-NPU.md": "c5d830cb199c0de93fff24168346aec4fd0acd752dbfba89fa4983745aad55a3",
+    "tests/diffusion/models/minimax_h3/test_minimax_h3_audio_split_residency.py": "754aede536806705983b8691cb273d9187e739384bed6f67a30d8d02f79321b9",
+    "tests/model_executor/models/test_minimax_h3_audio_encode_early.py": "96f0d8b0c9be571e5c6b25602c5af2a47adfb84035a9d4398507d50f37e9bc7d",
+    "vllm_omni/diffusion/models/minimax_h3/pipeline_minimax_h3.py": "7e9ee19eecb8a191c452fd78bc273d9d236a88812ebb25c85828297dc0dbd0fa",
+    "vllm_omni/diffusion/models/minimax_h3/vae.py": "41e5135664ad667bb5c6f02d3775661fe261b08cb8a2e232e1333ff84f6805db",
+    "vllm_omni/model_executor/models/minimax_h3/encoder_processing.py": "f5a96cef775b4d56b935428b12b93315e51688e11d4f3fd3fd675f038564f236",
+    "vllm_omni/diffusion/offloader/module_residency.py": "bb5d0305b82cc863c8737c7ca329b7533a93cc488d74cb9f415f60db630d421c"
+  },
+  "input_url": "https://cdn.hailuoai.com/prod/hailuo_demo/testsets/h3_promo_eval_ref2va/gallery/sr_v2p26_trio_seed42_20260724/inputs/297573323635_00_%E8%A7%86%E9%A2%911_YnyRbxEwio_video_20260525_163755_1927e9d3.mp4",
+  "input_sha256": "d6edc20ac82aa980c9cbd0b05b371f60d12dc8d018492e571b42de0086819c41",
+  "driver": "25.6.rc3.1",
+  "image": "quay.io/ascend/vllm-omni:v0.35.0rc1-a5",
+  "image_id": "sha256:c7f74ee236e6cf91197aaeb830935200ada89c048572d35f1a77bb1d60766089"
+}

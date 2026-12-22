@@ -1,0 +1,25 @@
+{
+  "base": "3b04793d4dc370caf46ab76b661b7a29b6faa198",
+  "head": "b5328abff3b73bea83f85ac2a2b000d86c1c2915",
+  "base_files": {
+    "tests/diffusion/models/minimax_h3/test_minimax_h3_offload.py": "4d134a90e5e453214264d73354a46050ad8facfab81723a7757fd4225b69d1dc",
+    "tests/diffusion/models/minimax_h3/test_minimax_h3_vae_split_residency.py": "73a76f1edf319f4050e6197d6da130ee8f47169328c8677f006bce7fc1da427a",
+    "vllm_omni/diffusion/models/minimax_h3/pipeline_minimax_h3.py": "1d07386aa44296fadb6a82c21442b52395344705f9f2382e374030f3550917ba",
+    "vllm_omni/model_executor/models/minimax_h3/encoder_processing.py": "f5a96cef775b4d56b935428b12b93315e51688e11d4f3fd3fd675f038564f236",
+    "vllm_omni/diffusion/offloader/module_residency.py": "bb5d0305b82cc863c8737c7ca329b7533a93cc488d74cb9f415f60db630d421c",
+    "vllm_omni/diffusion/models/minimax_h3/vae.py": "1a8919c74d9e4823667fc11c64eb21c11c70cfe5fee46cd817a694e80520b097"
+  },
+  "head_files": {
+    "tests/diffusion/models/minimax_h3/test_minimax_h3_offload.py": "7e2007beb46ddde1fe6710c09681c426dea3275043040a5ec9d8ad026b59d8e1",
+    "tests/diffusion/models/minimax_h3/test_minimax_h3_vae_split_residency.py": "f7dfcbb18a9e1e762d6cad9bf62edc533af5bdb8c074589494e4d4cbe92d0491",
+    "vllm_omni/diffusion/models/minimax_h3/pipeline_minimax_h3.py": "0f210ae992113e370efea4b04e2a72955821985e203f417d888a7da1cfac8f83",
+    "vllm_omni/model_executor/models/minimax_h3/encoder_processing.py": "f5a96cef775b4d56b935428b12b93315e51688e11d4f3fd3fd675f038564f236",
+    "vllm_omni/diffusion/offloader/module_residency.py": "bb5d0305b82cc863c8737c7ca329b7533a93cc488d74cb9f415f60db630d421c",
+    "vllm_omni/diffusion/models/minimax_h3/vae.py": "1a8919c74d9e4823667fc11c64eb21c11c70cfe5fee46cd817a694e80520b097"
+  },
+  "input_url": "https://cdn.hailuoai.com/prod/hailuo_demo/testsets/h3_promo_eval_ref2va/gallery/sr_v2p26_trio_seed42_20260724/inputs/297573323635_00_%E8%A7%86%E9%A2%911_YnyRbxEwio_video_20260525_163755_1927e9d3.mp4",
+  "input_sha256": "d6edc20ac82aa980c9cbd0b05b371f60d12dc8d018492e571b42de0086819c41",
+  "driver": "25.6.rc3.1",
+  "image": "quay.io/ascend/vllm-omni:v0.35.0rc1-a5",
+  "image_id": "sha256:c7f74ee236e6cf91197aaeb830935200ada89c048572d35f1a77bb1d60766089"
+}

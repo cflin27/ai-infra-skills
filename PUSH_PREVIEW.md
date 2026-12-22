@@ -1,5 +1,9 @@
 # Push Preview: AI Infra Skills
 
+## MiniMax-H3 encoder residency on 3b04793d
+
+Archive matched [video](https://github.com/vllm-project/vllm-omni/pull/9494) and [audio](https://github.com/vllm-project/vllm-omni/pull/11004) encoder measurements, reproduction scripts and identical Ref2VA outputs.
+
 ## Wrapper and offload hook lifecycle
 
 Exercise a forward after teardown and after re-enable. Compare the target base and candidate, and check hook invocations and output parity. [Cache-DiT #1530](https://github.com/vipshop/cache-dit/pull/1530)
