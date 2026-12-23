@@ -1,5 +1,9 @@
 # Push Preview: AI Infra Skills
 
+## MiniMax-H3 Ascend encoder checks on ef319fde
+
+[Five PRs](materials/prs/vllm-omni-h3-20261223/README.md) share per-rank measurements, scoped timing, replay scripts and matching Ref2VA outputs. The records include native HCCL limits and separate cold-request results.
+
 ## MiniMax-H3 encoder residency on 3b04793d
 
 Archive matched [video](https://github.com/vllm-project/vllm-omni/pull/9494) and [audio](https://github.com/vllm-project/vllm-omni/pull/11004) encoder measurements, reproduction scripts and identical Ref2VA outputs. The audio rerun covers decoder cleanup after an encoder cache error.

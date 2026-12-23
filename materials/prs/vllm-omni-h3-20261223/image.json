@@ -1,0 +1,56 @@
+{
+  "img0": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 832,
+        "height": 480,
+        "r_frame_rate": "24/1",
+        "duration": "4.458333",
+        "nb_frames": "107"
+      },
+      {
+        "codec_type": "audio",
+        "sample_rate": "32000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "4.450000",
+        "nb_frames": "141"
+      }
+    ],
+    "sha": "33a819b71ebf930dca92c8b5233305f26f43c4d4b97b7808cb03ce8a664b08ef",
+    "http": "200 217.967672 2415323",
+    "api_exit": 0,
+    "rgb": "77f02b0c50a7b9d4e8998997129ead8d35fa18118f12ffc15cd56d7be59996c5",
+    "pcm": "4519e74256b5d55421f8fbec56ecdccf428b09a6e7bb0d6147908aa733c1899b"
+  },
+  "img1": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 832,
+        "height": 480,
+        "r_frame_rate": "24/1",
+        "duration": "4.458333",
+        "nb_frames": "107"
+      },
+      {
+        "codec_type": "audio",
+        "sample_rate": "32000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "4.450000",
+        "nb_frames": "141"
+      }
+    ],
+    "sha": "33a819b71ebf930dca92c8b5233305f26f43c4d4b97b7808cb03ce8a664b08ef",
+    "http": "200 217.594836 2415323",
+    "api_exit": 0,
+    "rgb": "77f02b0c50a7b9d4e8998997129ead8d35fa18118f12ffc15cd56d7be59996c5",
+    "pcm": "4519e74256b5d55421f8fbec56ecdccf428b09a6e7bb0d6147908aa733c1899b"
+  }
+}
