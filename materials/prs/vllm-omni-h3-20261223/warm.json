@@ -1,0 +1,122 @@
+{
+  "warmbase": [
+    {
+      "index": 0,
+      "http": 200,
+      "seconds": 54.362701,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 1,
+      "http": 200,
+      "seconds": 66.688255,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 2,
+      "http": 200,
+      "seconds": 51.080076,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 3,
+      "http": 200,
+      "seconds": 71.621821,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    }
+  ],
+  "warmtile": [
+    {
+      "index": 0,
+      "http": 200,
+      "seconds": 55.298544,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 1,
+      "http": 200,
+      "seconds": 61.081959,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 2,
+      "http": 200,
+      "seconds": 53.721103,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 3,
+      "http": 200,
+      "seconds": 65.379184,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    }
+  ],
+  "warmnorm": [
+    {
+      "index": 0,
+      "http": 200,
+      "seconds": 56.082212,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 1,
+      "http": 200,
+      "seconds": 51.409798,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 2,
+      "http": 200,
+      "seconds": 53.743795,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 3,
+      "http": 200,
+      "seconds": 53.72984,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    }
+  ],
+  "warmpad": [
+    {
+      "index": 0,
+      "http": 200,
+      "seconds": 53.784951,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 1,
+      "http": 200,
+      "seconds": 63.543033,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 2,
+      "http": 200,
+      "seconds": 51.14913,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    },
+    {
+      "index": 3,
+      "http": 200,
+      "seconds": 51.438569,
+      "bytes": 3972836,
+      "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44"
+    }
+  ]
+}

@@ -28,3 +28,19 @@ Cold requests used separate cards with concurrent loading. Base and #11003 ran o
 The first two-rank #10167 request at 832×480 reached the balanced encoder on both ranks. Both revisions returned HTTP 500 with HcclAllGather errors during denoising. A 1-second retry was rejected by the minimum duration check on both arms. Neither failed attempt is included in the output comparisons.
 
 The [two-rank 256×256 retry](balanced.json) at four seconds completed with HTTP 200 on both arms. The candidate recorded two successful windows per rank (clip spans 0–2 and 2–4, task limit 4). The [107-frame MP4](balanced.mp4), RGB and stereo PCM were identical. The request took 27.80 → 24.92 s in this single pair. This smaller output checks the scheduling path and leaves the 832×480 denoising failure open.
+
+## HTTP peak memory and latency
+
+Each [pair](peaks.json) used the same public input, output size, seed and 1 NFE as its linked MP4. Each arm ran once on separate cards on the same host. The API reported peak reserved MiB on the primary worker. Times include concurrent host activity. Use these samples for memory and parity checks only.
+
+| PR | Control → change | HTTP seconds | Peak reserved MiB |
+| --- | --- | ---: | ---: |
+| #9467 | convOff → convOn | 26.61 → 25.53 | 13706 → 13706 |
+| #9468 | normOff → normOn | 53.65 → 52.71 | 17034 → 17634 |
+| #10167 | balOff → balOn | 30.00 → 24.36 | 15496 → 15498 |
+| #11003 | tileOff → tileOn | 135.88 → 54.53 | 17034 → 15474 |
+| #11205 | padBase → padOn | 54.34 → 53.61 | 17034 → 17034 |
+
+[Warm video requests](warm.json) used four services sharing a host. After a warmup, three synchronized starts averaged 63.13 s on base, 60.06 s with streaming, 52.96 s with fusion and 55.38 s with empty padding skipped. All 16 responses matched video.mp4 byte for byte. Base ranged from 51.08 to 71.62 s, so these data do not establish a request-level speedup.
+
+[Reviewed revisions](revisions.json) map measured commits to later edits. For each changed production Python file, the parsed syntax tree including type comments matched the measured revision.

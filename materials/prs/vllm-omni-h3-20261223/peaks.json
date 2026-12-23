@@ -1,0 +1,152 @@
+{
+  "balOff": {
+    "bytes": 391415,
+    "fusion": null,
+    "http": 200,
+    "inference_time_s": 29.993,
+    "mode": "httpbaloff",
+    "peak_reserved_MiB": 15496.0,
+    "seconds": 29.999126,
+    "sha": "a38f5678e34025dbca2bb94637a6af2e94d6b3356a21f50b81db970082bfa749",
+    "stage_durations": {
+      "queue_wait_ms": 1.1156601831316948,
+      "stage_0_gen_ms": 29965.531410183758
+    },
+    "version": "6ac02f747b47bef63fa53a9dda2509699a7c45fd"
+  },
+  "balOn": {
+    "bytes": 391415,
+    "fusion": null,
+    "http": 200,
+    "inference_time_s": 24.355,
+    "mode": "httpbalon",
+    "peak_reserved_MiB": 15498.0,
+    "seconds": 24.362458,
+    "sha": "a38f5678e34025dbca2bb94637a6af2e94d6b3356a21f50b81db970082bfa749",
+    "stage_durations": {
+      "queue_wait_ms": 1.9446401856839657,
+      "stage_0_gen_ms": 24328.851700294763
+    },
+    "version": "6ac02f747b47bef63fa53a9dda2509699a7c45fd"
+  },
+  "convOff": {
+    "bytes": 2415323,
+    "fusion": 0,
+    "http": 200,
+    "inference_time_s": 26.559,
+    "mode": "httpimage",
+    "peak_reserved_MiB": 13706.0,
+    "seconds": 26.609431,
+    "sha": "33a819b71ebf930dca92c8b5233305f26f43c4d4b97b7808cb03ce8a664b08ef",
+    "stage_durations": {
+      "queue_wait_ms": 1.0989699512720108,
+      "stage_0_gen_ms": 26540.681730024517
+    },
+    "version": "b000584b3e6a089ddc33925a81dfe372fad9f87c"
+  },
+  "convOn": {
+    "bytes": 2415323,
+    "fusion": 1,
+    "http": 200,
+    "inference_time_s": 25.476,
+    "mode": "httpimage",
+    "peak_reserved_MiB": 13706.0,
+    "seconds": 25.526825,
+    "sha": "33a819b71ebf930dca92c8b5233305f26f43c4d4b97b7808cb03ce8a664b08ef",
+    "stage_durations": {
+      "queue_wait_ms": 0.9999796748161316,
+      "stage_0_gen_ms": 25457.815690431744
+    },
+    "version": "b000584b3e6a089ddc33925a81dfe372fad9f87c"
+  },
+  "normOff": {
+    "bytes": 3972836,
+    "fusion": 0,
+    "http": 200,
+    "inference_time_s": 53.615,
+    "mode": "http",
+    "peak_reserved_MiB": 17034.0,
+    "seconds": 53.647026,
+    "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44",
+    "stage_durations": {
+      "queue_wait_ms": 0.7500899955630302,
+      "stage_0_gen_ms": 53610.302759800106
+    },
+    "version": "25fa6a7377c581d6c7a2913c0e36a0e6cc822e9f"
+  },
+  "normOn": {
+    "bytes": 3972836,
+    "fusion": 1,
+    "http": 200,
+    "inference_time_s": 52.672,
+    "mode": "http",
+    "peak_reserved_MiB": 17634.0,
+    "seconds": 52.710484,
+    "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44",
+    "stage_durations": {
+      "queue_wait_ms": 0.650420319288969,
+      "stage_0_gen_ms": 52667.90324030444
+    },
+    "version": "25fa6a7377c581d6c7a2913c0e36a0e6cc822e9f"
+  },
+  "padBase": {
+    "bytes": 3972836,
+    "fusion": null,
+    "http": 200,
+    "inference_time_s": 54.301,
+    "mode": "http",
+    "peak_reserved_MiB": 17034.0,
+    "seconds": 54.339263,
+    "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44",
+    "stage_durations": {
+      "queue_wait_ms": 0.6863502785563469,
+      "stage_0_gen_ms": 54296.52416985482
+    },
+    "version": "ef319fdeb84c8342cc77d489cd4f0c6de3b9d51d"
+  },
+  "padOn": {
+    "bytes": 3972836,
+    "fusion": null,
+    "http": 200,
+    "inference_time_s": 53.578,
+    "mode": "http",
+    "peak_reserved_MiB": 17034.0,
+    "seconds": 53.611159,
+    "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44",
+    "stage_durations": {
+      "queue_wait_ms": 0.6122295744717121,
+      "stage_0_gen_ms": 53573.4584601596
+    },
+    "version": "ceb14ea77012db7f6c80bcf76be78b0f2a12bce7"
+  },
+  "tileOff": {
+    "bytes": 3972836,
+    "fusion": null,
+    "http": 200,
+    "inference_time_s": 135.84,
+    "mode": "http",
+    "peak_reserved_MiB": 17034.0,
+    "seconds": 135.879196,
+    "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44",
+    "stage_durations": {
+      "queue_wait_ms": 1.2664701789617538,
+      "stage_0_gen_ms": 135833.88045011088
+    },
+    "version": "085f19a2b83b58d108e427261e23d882b938bc75"
+  },
+  "tileOn": {
+    "bytes": 3972836,
+    "fusion": null,
+    "http": 200,
+    "inference_time_s": 54.494,
+    "mode": "httptile",
+    "peak_reserved_MiB": 15474.0,
+    "seconds": 54.531135,
+    "sha": "33c8e637ad30dceefa5838eda460ed32de98172965f3efbbc1aaf5967178de44",
+    "stage_durations": {
+      "queue_wait_ms": 0.827619805932045,
+      "stage_0_gen_ms": 54489.13154983893
+    },
+    "version": "085f19a2b83b58d108e427261e23d882b938bc75"
+  }
+}

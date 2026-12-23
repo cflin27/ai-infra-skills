@@ -63,7 +63,7 @@ for i in {1..800}; do
 done
 [[ "$ready" == 1 ]] || exit 1
 date +%s.%N > request.start
-curl --fail-with-body -sS --max-time 660 -X POST "http://127.0.0.1:$port/v1/videos/sync" \
+curl -D headers.txt --fail-with-body -sS --max-time 660 -X POST "http://127.0.0.1:$port/v1/videos/sync" \
     -F 'prompt=Continue the action in the reference video with coherent motion and sound.' \
     -F 'width=832' -F 'height=480' -F 'fps=24' -F 'num_inference_steps=1' \
     -F 'flow_shift=12' -F 'seed=3101' \

@@ -1,0 +1,33 @@
+{
+  "11003": {
+    "measured": "8b9abd7493ce47d8ed4e694c485256f33d69c7da",
+    "reviewed": "6b45fbe1fb43bd2885af1e3245f00961c73b59ab",
+    "production_files_with_identical_AST": [
+      "vllm_omni/diffusion/models/minimax_h3/vae.py"
+    ]
+  },
+  "11205": {
+    "measured": "ceb14ea77012db7f6c80bcf76be78b0f2a12bce7",
+    "reviewed": "be6156a86559bbb482623dd9fd25d3a04d054ba2",
+    "production_files_with_identical_AST": [
+      "vllm_omni/diffusion/models/minimax_h3/ops/vae/npu_skip_noop_pad.py"
+    ]
+  },
+  "10167": {
+    "measured": "6ac02f747b47bef63fa53a9dda2509699a7c45fd",
+    "reviewed": "8993677d31f6a8fd753315384cb7f0614c285c57",
+    "production_files_with_identical_AST": [
+      "vllm_omni/diffusion/models/minimax_h3/vae_tile_balance.py"
+    ]
+  },
+  "9467": {
+    "measured": "b000584b3e6a089ddc33925a81dfe372fad9f87c",
+    "reviewed": "b000584b3e6a089ddc33925a81dfe372fad9f87c",
+    "production_files_with_identical_AST": []
+  },
+  "9468": {
+    "measured": "25fa6a7377c581d6c7a2913c0e36a0e6cc822e9f",
+    "reviewed": "25fa6a7377c581d6c7a2913c0e36a0e6cc822e9f",
+    "production_files_with_identical_AST": []
+  }
+}
