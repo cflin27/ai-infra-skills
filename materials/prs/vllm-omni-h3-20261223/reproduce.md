@@ -48,3 +48,15 @@ Hash the returned MP4, then the output of `ffmpeg -v error -i output.mp4 -an -pi
 ## HTTP peak memory replay
 
 Use the commit and mode in [each row](peaks.json). Pass the mode as the only argument to the HTTP script. Run the same two-rank small script for both bal arms, and the single-card full script for the others. Set `VLLM_LOGGING_LEVEL=DEBUG`. Set `VLLM_OMNI_H3_VAE_ENCODER_FUSION` to the recorded fusion value when non-null. Otherwise leave it unset. The streaming variable starts unset and the script enables it for httptile. Use separate cards for paired requests. Each script captures the response headers in headers.txt. Record X-Peak-Memory-MB (primary rank peak reserved MiB), X-Inference-Time-S and X-Stage-Durations. Compare HTTP time_total and SHA-256 against the matched media. Each service returned HTTP 200 and exited normally.
+
+## Encoder switch replay
+
+Use [toggle.py](toggle.py) in the component environment above. For [#9467](convSwitch.json) set src=9467 and mode=images. For [#9468](normSwitch.json) use src=9468 (host A revision) and mode=both. Run each series on a single device with the corresponding checkout on PYTHONPATH and an empty output directory. Each process warms up once per workload (index 0), then times three six-image batches and, for #9468, one 124-frame encode. Both series ran concurrently on different devices. Conditioning hashes matched the respective base.
+
+```bash
+for flag in 0 1 1 0; do
+  VLLM_OMNI_H3_VAE_ENCODER_FUSION=$flag python /scripts/toggle.py "$mode" "$src"
+done
+```
+
+For the [resident #9467 comparison](resident.json), run `python /scripts/resident.py images 9467` with fusion enabled. The script loads the encoder once and alternates the saved native and optimized Conv3D forwards on the same model. One ABBA cycle warms both paths. The next five cycles time ten batches per arm, including image preparation and conditioning but excluding staging and offload.

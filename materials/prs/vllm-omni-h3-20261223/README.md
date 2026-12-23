@@ -44,3 +44,8 @@ Each [pair](peaks.json) used the same public input, output size, seed and 1 NFE 
 [Warm video requests](warm.json) used four services sharing a host. After a warmup, three synchronized starts averaged 63.13 s on base, 60.06 s with streaming, 52.96 s with fusion and 55.38 s with empty padding skipped. All 16 responses matched video.mp4 byte for byte. Base ranged from 51.08 to 71.62 s, so these data do not establish a request-level speedup.
 
 [Reviewed revisions](revisions.json) map measured commits to later edits. For each changed production Python file, the parsed syntax tree including type comments matched the measured revision.
+
+## Isolating the encoder changes
+
+- #9467 at b000584b, [six images including staging and offload](convSwitch.json), off → on: 241.65 → 239.93 ms, six samples per arm with overlapping ranges. With [the same resident model](resident.json), alternating the two convolution methods gave 136.67 → 74.44 ms (−45.5%, ten batches per arm). The earlier 15.5% reduction including transfers varied across runs.
+- #9468 at df080a04, [fusion off → on](normSwitch.json): 24.121 → 23.715 s for resident video (−1.68%, two samples per arm). The image batch including transfers took 244.88 → 245.35 ms, six samples per arm. The image results do not show a consistent benefit.
